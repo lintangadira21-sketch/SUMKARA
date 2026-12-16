@@ -1,0 +1,103 @@
+kode_wilayah,wilayah_std,tahun,jumlah_deteksi_total,jumlah_hotspot_high,jumlah_hotspot_medium,jumlah_hotspot_low,jumlah_hotspot_high_medium,tanggal_awal,tanggal_akhir,status_deteksi
+1601,Ogan Komering Ulu,2021,12,1,11,0,12,2021-05-06,2021-12-18,Ada catatan deteksi
+1602,Ogan Komering Ilir,2021,139,4,110,25,114,2021-01-23,2021-12-30,Ada catatan deteksi
+1603,Muara Enim,2021,13,0,13,0,13,2021-02-08,2021-12-02,Ada catatan deteksi
+1604,Lahat,2021,35,0,28,7,28,2021-01-23,2021-12-02,Ada catatan deteksi
+1605,Musi Rawas,2021,45,7,35,3,42,2021-04-06,2021-12-02,Ada catatan deteksi
+1606,Musi Banyuasin,2021,49,0,44,5,44,2021-03-21,2021-12-30,Ada catatan deteksi
+1607,Banyuasin,2021,47,0,42,5,42,2021-01-21,2021-11-09,Ada catatan deteksi
+1608,Ogan Komering Ulu Timur,2021,4,1,3,0,4,2021-06-15,2021-10-17,Ada catatan deteksi
+1609,Ogan Komering Ulu Selatan,2021,8,1,7,0,8,2021-01-23,2021-10-31,Ada catatan deteksi
+1610,Ogan Ilir,2021,11,1,10,0,11,2021-04-06,2021-10-31,Ada catatan deteksi
+1611,Empat Lawang,2021,4,0,4,0,4,2021-09-18,2021-10-10,Ada catatan deteksi
+1612,Penukal Abab Lematang Ilir,2021,13,3,8,2,11,2021-06-05,2021-12-02,Ada catatan deteksi
+1613,Musi Rawas Utara,2021,NA,NA,NA,NA,NA,NA,NA,Tidak ada catatan deteksi
+1671,Kota Palembang,2021,3,0,2,1,2,2021-05-24,2021-10-23,Ada catatan deteksi
+1672,Kota Pagar Alam,2021,NA,NA,NA,NA,NA,NA,NA,Tidak ada catatan deteksi
+1673,Kota Lubuklinggau,2021,3,1,2,0,3,2021-07-02,2021-09-22,Ada catatan deteksi
+1674,Kota Prabumulih,2021,NA,NA,NA,NA,NA,NA,NA,Tidak ada catatan deteksi
+1601,Ogan Komering Ulu,2022,18,4,14,0,18,2022-01-17,2022-12-16,Ada catatan deteksi
+1602,Ogan Komering Ilir,2022,59,3,45,11,48,2022-01-17,2022-12-07,Ada catatan deteksi
+1603,Muara Enim,2022,15,0,15,0,15,2022-02-18,2022-09-30,Ada catatan deteksi
+1604,Lahat,2022,21,0,17,4,17,2022-03-13,2022-12-16,Ada catatan deteksi
+1605,Musi Rawas,2022,40,5,35,0,40,2022-02-27,2022-12-16,Ada catatan deteksi
+1606,Musi Banyuasin,2022,79,11,65,3,76,2022-01-05,2022-12-16,Ada catatan deteksi
+1607,Banyuasin,2022,29,0,24,5,24,2022-02-16,2022-11-28,Ada catatan deteksi
+1608,Ogan Komering Ulu Timur,2022,5,1,4,0,5,2022-07-08,2022-11-02,Ada catatan deteksi
+1609,Ogan Komering Ulu Selatan,2022,20,2,18,0,20,2022-03-31,2022-10-31,Ada catatan deteksi
+1610,Ogan Ilir,2022,5,0,5,0,5,2022-03-22,2022-08-11,Ada catatan deteksi
+1611,Empat Lawang,2022,9,0,9,0,9,2022-02-18,2022-11-02,Ada catatan deteksi
+1612,Penukal Abab Lematang Ilir,2022,26,7,19,0,26,2022-03-23,2022-11-22,Ada catatan deteksi
+1613,Musi Rawas Utara,2022,38,3,33,2,36,2022-03-22,2022-12-16,Ada catatan deteksi
+1671,Kota Palembang,2022,1,0,1,0,1,2022-05-18,2022-05-18,Ada catatan deteksi
+1672,Kota Pagar Alam,2022,2,0,1,1,1,2022-08-24,2022-12-19,Ada catatan deteksi
+1673,Kota Lubuklinggau,2022,1,0,1,0,1,2022-08-18,2022-08-18,Ada catatan deteksi
+1674,Kota Prabumulih,2022,NA,NA,NA,NA,NA,NA,NA,Tidak ada catatan deteksi
+1601,Ogan Komering Ulu,2023,101,17,75,9,92,2023-03-21,2023-11-20,Ada catatan deteksi
+1602,Ogan Komering Ilir,2023,3976,1323,2313,340,3636,2023-01-24,2023-12-18,Ada catatan deteksi
+1603,Muara Enim,2023,139,31,102,6,133,2023-04-04,2023-12-18,Ada catatan deteksi
+1604,Lahat,2023,118,19,95,4,114,2023-02-05,2023-12-02,Ada catatan deteksi
+1605,Musi Rawas,2023,123,31,90,2,121,2023-02-14,2023-11-15,Ada catatan deteksi
+1606,Musi Banyuasin,2023,625,198,382,45,580,2023-01-22,2023-12-28,Ada catatan deteksi
+1607,Banyuasin,2023,399,95,276,28,371,2023-04-11,2023-12-12,Ada catatan deteksi
+1608,Ogan Komering Ulu Timur,2023,138,40,91,7,131,2023-05-23,2023-11-08,Ada catatan deteksi
+1609,Ogan Komering Ulu Selatan,2023,40,6,33,1,39,2023-02-05,2023-12-16,Ada catatan deteksi
+1610,Ogan Ilir,2023,235,55,172,8,227,2023-06-01,2023-12-18,Ada catatan deteksi
+1611,Empat Lawang,2023,48,3,44,1,47,2023-02-05,2023-12-18,Ada catatan deteksi
+1612,Penukal Abab Lematang Ilir,2023,73,25,44,4,69,2023-03-23,2023-12-16,Ada catatan deteksi
+1613,Musi Rawas Utara,2023,246,54,189,3,243,2023-01-10,2023-12-28,Ada catatan deteksi
+1671,Kota Palembang,2023,10,0,8,2,8,2023-05-12,2023-11-13,Ada catatan deteksi
+1672,Kota Pagar Alam,2023,NA,NA,NA,NA,NA,NA,NA,Tidak ada catatan deteksi
+1673,Kota Lubuklinggau,2023,9,1,8,0,9,2023-03-26,2023-10-17,Ada catatan deteksi
+1674,Kota Prabumulih,2023,2,0,2,0,2,2023-09-22,2023-10-04,Ada catatan deteksi
+1601,Ogan Komering Ulu,2024,55,4,51,0,55,2024-02-27,2024-10-30,Ada catatan deteksi
+1602,Ogan Komering Ilir,2024,184,25,135,24,160,2024-01-29,2024-12-08,Ada catatan deteksi
+1603,Muara Enim,2024,108,12,92,4,104,2024-01-23,2024-11-13,Ada catatan deteksi
+1604,Lahat,2024,29,1,26,2,27,2024-03-30,2024-11-13,Ada catatan deteksi
+1605,Musi Rawas,2024,133,32,98,3,130,2024-03-18,2024-11-11,Ada catatan deteksi
+1606,Musi Banyuasin,2024,354,52,282,20,334,2024-01-31,2024-12-28,Ada catatan deteksi
+1607,Banyuasin,2024,99,26,66,7,92,2024-01-16,2024-11-15,Ada catatan deteksi
+1608,Ogan Komering Ulu Timur,2024,46,7,35,4,42,2024-06-13,2024-10-22,Ada catatan deteksi
+1609,Ogan Komering Ulu Selatan,2024,40,9,29,2,38,2024-01-23,2024-12-28,Ada catatan deteksi
+1610,Ogan Ilir,2024,29,4,25,0,29,2024-01-16,2024-11-08,Ada catatan deteksi
+1611,Empat Lawang,2024,17,2,15,0,17,2024-07-19,2024-10-29,Ada catatan deteksi
+1612,Penukal Abab Lematang Ilir,2024,63,21,41,1,62,2024-01-23,2024-11-13,Ada catatan deteksi
+1613,Musi Rawas Utara,2024,137,26,105,6,131,2024-03-22,2024-12-11,Ada catatan deteksi
+1671,Kota Palembang,2024,1,0,1,0,1,2024-09-05,2024-09-05,Ada catatan deteksi
+1672,Kota Pagar Alam,2024,2,0,2,0,2,2024-04-13,2024-05-14,Ada catatan deteksi
+1673,Kota Lubuklinggau,2024,4,0,2,2,2,2024-04-08,2024-10-12,Ada catatan deteksi
+1674,Kota Prabumulih,2024,7,2,5,0,7,2024-03-30,2024-10-17,Ada catatan deteksi
+1601,Ogan Komering Ulu,2025,47,5,42,0,47,2025-05-02,2025-11-01,Ada catatan deteksi
+1602,Ogan Komering Ilir,2025,73,6,55,12,61,2025-02-08,2025-11-24,Ada catatan deteksi
+1603,Muara Enim,2025,105,6,94,5,100,2025-02-13,2025-12-20,Ada catatan deteksi
+1604,Lahat,2025,52,4,44,4,48,2025-05-10,2025-11-24,Ada catatan deteksi
+1605,Musi Rawas,2025,120,16,101,3,117,2025-01-04,2025-11-29,Ada catatan deteksi
+1606,Musi Banyuasin,2025,159,19,139,1,158,2025-02-08,2025-11-06,Ada catatan deteksi
+1607,Banyuasin,2025,22,1,17,4,18,2025-02-08,2025-10-09,Ada catatan deteksi
+1608,Ogan Komering Ulu Timur,2025,20,1,19,0,20,2025-05-07,2025-11-01,Ada catatan deteksi
+1609,Ogan Komering Ulu Selatan,2025,28,5,22,1,27,2025-05-20,2025-11-24,Ada catatan deteksi
+1610,Ogan Ilir,2025,32,6,26,0,32,2025-01-04,2025-11-29,Ada catatan deteksi
+1611,Empat Lawang,2025,16,1,15,0,16,2025-05-28,2025-09-24,Ada catatan deteksi
+1612,Penukal Abab Lematang Ilir,2025,72,16,54,2,70,2025-02-13,2025-12-02,Ada catatan deteksi
+1613,Musi Rawas Utara,2025,104,19,81,4,100,2025-01-04,2025-12-01,Ada catatan deteksi
+1671,Kota Palembang,2025,NA,NA,NA,NA,NA,NA,NA,Tidak ada catatan deteksi
+1672,Kota Pagar Alam,2025,NA,NA,NA,NA,NA,NA,NA,Tidak ada catatan deteksi
+1673,Kota Lubuklinggau,2025,6,0,6,0,6,2025-08-22,2025-09-01,Ada catatan deteksi
+1674,Kota Prabumulih,2025,4,0,4,0,4,2025-03-18,2025-09-26,Ada catatan deteksi
+1601,Ogan Komering Ulu,2026,278,54,216,8,270,2026-03-17,2026-11-16,Ada catatan deteksi
+1602,Ogan Komering Ilir,2026,6272,2751,3154,367,5905,2026-02-11,2026-12-12,Ada catatan deteksi
+1603,Muara Enim,2026,1290,496,747,47,1243,2026-01-07,2026-12-12,Ada catatan deteksi
+1604,Lahat,2026,190,10,176,4,186,2026-01-24,2026-12-07,Ada catatan deteksi
+1605,Musi Rawas,2026,424,96,322,6,418,2026-03-02,2026-12-12,Ada catatan deteksi
+1606,Musi Banyuasin,2026,2090,809,1170,111,1979,2026-01-25,2026-12-12,Ada catatan deteksi
+1607,Banyuasin,2026,1746,597,1022,127,1619,2026-03-09,2026-12-07,Ada catatan deteksi
+1608,Ogan Komering Ulu Timur,2026,458,141,300,17,441,2026-02-22,2026-12-02,Ada catatan deteksi
+1609,Ogan Komering Ulu Selatan,2026,174,28,145,1,173,2026-03-12,2026-11-06,Ada catatan deteksi
+1610,Ogan Ilir,2026,472,131,328,13,459,2026-02-04,2026-12-12,Ada catatan deteksi
+1611,Empat Lawang,2026,64,6,57,1,63,2026-05-29,2026-10-26,Ada catatan deteksi
+1612,Penukal Abab Lematang Ilir,2026,285,63,211,11,274,2026-01-07,2026-12-12,Ada catatan deteksi
+1613,Musi Rawas Utara,2026,427,111,302,14,413,2026-01-07,2026-11-16,Ada catatan deteksi
+1671,Kota Palembang,2026,13,4,9,0,13,2026-05-02,2026-10-14,Ada catatan deteksi
+1672,Kota Pagar Alam,2026,5,0,3,2,3,2026-08-08,2026-10-16,Ada catatan deteksi
+1673,Kota Lubuklinggau,2026,10,2,8,0,10,2026-05-29,2026-09-15,Ada catatan deteksi
+1674,Kota Prabumulih,2026,8,1,7,0,8,2026-01-07,2026-09-04,Ada catatan deteksi

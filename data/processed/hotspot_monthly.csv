@@ -1,0 +1,2389 @@
+tahun,bulan,wilayah_std,satelit,confidence,jumlah_hotspot
+2021,1,Banyuasin,NASA-MODIS,Medium,2
+2021,1,Lahat,NASA-MODIS,Medium,1
+2021,1,Ogan Komering Ilir,NASA-MODIS,High,1
+2021,1,Ogan Komering Ilir,NASA-MODIS,Low,1
+2021,1,Ogan Komering Ulu Selatan,NASA-MODIS,Medium,1
+2021,2,Banyuasin,NASA-MODIS,Medium,3
+2021,2,Lahat,NASA-MODIS,Low,1
+2021,2,Muara Enim,NASA-MODIS,Medium,1
+2021,2,Ogan Komering Ilir,NASA-MODIS,Medium,1
+2021,3,Banyuasin,NASA-MODIS,Medium,1
+2021,3,Lahat,NASA-MODIS,Medium,5
+2021,3,Musi Banyuasin,NASA-MODIS,Medium,1
+2021,3,Ogan Komering Ilir,NASA-MODIS,Medium,8
+2021,4,Banyuasin,NASA-MODIS,Low,1
+2021,4,Banyuasin,NASA-MODIS,Medium,11
+2021,4,Lahat,NASA-MODIS,Low,1
+2021,4,Lahat,NASA-MODIS,Medium,3
+2021,4,Muara Enim,NASA-MODIS,Medium,1
+2021,4,Musi Banyuasin,NASA-MODIS,Low,2
+2021,4,Musi Banyuasin,NASA-MODIS,Medium,3
+2021,4,Musi Rawas,NASA-MODIS,Medium,3
+2021,4,Ogan Ilir,NASA-MODIS,Medium,1
+2021,4,Ogan Komering Ilir,NASA-MODIS,Low,4
+2021,4,Ogan Komering Ilir,NASA-MODIS,Medium,32
+2021,5,Banyuasin,NASA-MODIS,Medium,6
+2021,5,Kota Palembang,NASA-MODIS,Medium,1
+2021,5,Lahat,NASA-MODIS,Low,1
+2021,5,Lahat,NASA-MODIS,Medium,2
+2021,5,Muara Enim,NASA-MODIS,Medium,1
+2021,5,Musi Banyuasin,NASA-MODIS,Medium,5
+2021,5,Musi Rawas,NASA-MODIS,Medium,4
+2021,5,Ogan Ilir,NASA-MODIS,Medium,4
+2021,5,Ogan Komering Ilir,NASA-MODIS,High,1
+2021,5,Ogan Komering Ilir,NASA-MODIS,Low,6
+2021,5,Ogan Komering Ilir,NASA-MODIS,Medium,25
+2021,5,Ogan Komering Ulu,NASA-MODIS,High,1
+2021,6,Banyuasin,NASA-MODIS,Low,1
+2021,6,Banyuasin,NASA-MODIS,Medium,12
+2021,6,Lahat,NASA-MODIS,Low,1
+2021,6,Lahat,NASA-MODIS,Medium,6
+2021,6,Musi Banyuasin,NASA-MODIS,Medium,4
+2021,6,Musi Rawas,NASA-MODIS,High,2
+2021,6,Musi Rawas,NASA-MODIS,Low,1
+2021,6,Musi Rawas,NASA-MODIS,Medium,4
+2021,6,Ogan Komering Ilir,NASA-MODIS,Low,8
+2021,6,Ogan Komering Ilir,NASA-MODIS,Medium,11
+2021,6,Ogan Komering Ulu Timur,NASA-MODIS,Medium,2
+2021,6,Penukal Abab Lematang Ilir,NASA-MODIS,High,3
+2021,6,Penukal Abab Lematang Ilir,NASA-MODIS,Low,1
+2021,6,Penukal Abab Lematang Ilir,NASA-MODIS,Medium,6
+2021,7,Banyuasin,NASA-MODIS,Low,1
+2021,7,Banyuasin,NASA-MODIS,Medium,1
+2021,7,Kota Lubuklinggau,NASA-MODIS,Medium,2
+2021,7,Lahat,NASA-MODIS,Medium,2
+2021,7,Musi Banyuasin,NASA-MODIS,Medium,3
+2021,7,Musi Rawas,NASA-MODIS,High,2
+2021,7,Musi Rawas,NASA-MODIS,Medium,3
+2021,7,Ogan Komering Ilir,NASA-MODIS,Medium,2
+2021,7,Ogan Komering Ulu,NASA-MODIS,Medium,3
+2021,7,Penukal Abab Lematang Ilir,NASA-MODIS,Medium,1
+2021,9,Banyuasin,NASA-MODIS,Low,1
+2021,9,Banyuasin,NASA-MODIS,Medium,1
+2021,9,Empat Lawang,NASA-MODIS,Medium,2
+2021,9,Kota Lubuklinggau,NASA-MODIS,High,1
+2021,9,Kota Palembang,NASA-MODIS,Medium,1
+2021,9,Lahat,NASA-MODIS,Low,1
+2021,9,Lahat,NASA-MODIS,Medium,3
+2021,9,Muara Enim,NASA-MODIS,Medium,2
+2021,9,Musi Banyuasin,NASA-MODIS,Medium,4
+2021,9,Musi Rawas,NASA-MODIS,High,3
+2021,9,Musi Rawas,NASA-MODIS,Low,2
+2021,9,Musi Rawas,NASA-MODIS,Medium,12
+2021,9,Ogan Ilir,NASA-MODIS,Medium,1
+2021,9,Ogan Komering Ilir,NASA-MODIS,High,1
+2021,9,Ogan Komering Ilir,NASA-MODIS,Low,2
+2021,9,Ogan Komering Ilir,NASA-MODIS,Medium,19
+2021,9,Ogan Komering Ulu,NASA-MODIS,Medium,2
+2021,9,Ogan Komering Ulu Selatan,NASA-MODIS,High,1
+2021,9,Ogan Komering Ulu Selatan,NASA-MODIS,Medium,4
+2021,9,Penukal Abab Lematang Ilir,NASA-MODIS,Low,1
+2021,10,Banyuasin,NASA-MODIS,Low,1
+2021,10,Banyuasin,NASA-MODIS,Medium,2
+2021,10,Empat Lawang,NASA-MODIS,Medium,2
+2021,10,Kota Palembang,NASA-MODIS,Low,1
+2021,10,Lahat,NASA-MODIS,Low,1
+2021,10,Lahat,NASA-MODIS,Medium,2
+2021,10,Muara Enim,NASA-MODIS,Medium,7
+2021,10,Musi Banyuasin,NASA-MODIS,Low,1
+2021,10,Musi Banyuasin,NASA-MODIS,Medium,13
+2021,10,Musi Rawas,NASA-MODIS,Medium,3
+2021,10,Ogan Ilir,NASA-MODIS,High,1
+2021,10,Ogan Ilir,NASA-MODIS,Medium,4
+2021,10,Ogan Komering Ilir,NASA-MODIS,High,1
+2021,10,Ogan Komering Ilir,NASA-MODIS,Low,1
+2021,10,Ogan Komering Ilir,NASA-MODIS,Medium,6
+2021,10,Ogan Komering Ulu,NASA-MODIS,Medium,1
+2021,10,Ogan Komering Ulu Selatan,NASA-MODIS,Medium,2
+2021,10,Ogan Komering Ulu Timur,NASA-MODIS,High,1
+2021,10,Ogan Komering Ulu Timur,NASA-MODIS,Medium,1
+2021,11,Banyuasin,NASA-MODIS,Medium,3
+2021,11,Lahat,NASA-MODIS,Medium,1
+2021,11,Musi Banyuasin,NASA-MODIS,Low,1
+2021,11,Musi Banyuasin,NASA-MODIS,Medium,5
+2021,11,Musi Rawas,NASA-MODIS,Medium,5
+2021,11,Ogan Komering Ilir,NASA-MODIS,Low,1
+2021,11,Ogan Komering Ilir,NASA-MODIS,Medium,1
+2021,11,Ogan Komering Ulu,NASA-MODIS,Medium,3
+2021,12,Lahat,NASA-MODIS,Low,1
+2021,12,Lahat,NASA-MODIS,Medium,3
+2021,12,Muara Enim,NASA-MODIS,Medium,1
+2021,12,Musi Banyuasin,NASA-MODIS,Low,1
+2021,12,Musi Banyuasin,NASA-MODIS,Medium,6
+2021,12,Musi Rawas,NASA-MODIS,Medium,1
+2021,12,Ogan Komering Ilir,NASA-MODIS,Low,2
+2021,12,Ogan Komering Ilir,NASA-MODIS,Medium,5
+2021,12,Ogan Komering Ulu,NASA-MODIS,Medium,2
+2021,12,Penukal Abab Lematang Ilir,NASA-MODIS,Medium,1
+2022,1,Musi Banyuasin,NASA-MODIS,Medium,4
+2022,1,Ogan Komering Ilir,NASA-MODIS,Medium,1
+2022,1,Ogan Komering Ulu,NASA-MODIS,High,1
+2022,2,Banyuasin,NASA-MODIS,Low,1
+2022,2,Banyuasin,NASA-MODIS,Medium,2
+2022,2,Banyuasin,NASA-NOAA20,Medium,2
+2022,2,Empat Lawang,NASA-MODIS,Medium,2
+2022,2,Empat Lawang,NASA-NOAA20,Medium,2
+2022,2,Kota Pagar Alam,NASA-NOAA20,Medium,2
+2022,2,Kota Palembang,NASA-NOAA20,Medium,1
+2022,2,Lahat,NASA-NOAA20,Medium,3
+2022,2,Muara Enim,NASA-MODIS,Medium,1
+2022,2,Muara Enim,NASA-NOAA20,Medium,7
+2022,2,Musi Banyuasin,NASA-NOAA20,Medium,19
+2022,2,Musi Rawas,NASA-MODIS,Medium,1
+2022,2,Musi Rawas,NASA-NOAA20,Medium,6
+2022,2,Musi Rawas Utara,NASA-NOAA20,Medium,7
+2022,2,Ogan Komering Ilir,NASA-MODIS,Low,1
+2022,2,Ogan Komering Ilir,NASA-MODIS,Medium,4
+2022,2,Ogan Komering Ilir,NASA-NOAA20,Medium,11
+2022,2,Ogan Komering Ulu,NASA-NOAA20,Medium,3
+2022,2,Ogan Komering Ulu Selatan,NASA-NOAA20,Medium,10
+2022,2,Ogan Komering Ulu Timur,NASA-NOAA20,Medium,1
+2022,2,Penukal Abab Lematang Ilir,NASA-NOAA20,Medium,11
+2022,3,Banyuasin,NASA-NOAA20,Medium,3
+2022,3,Empat Lawang,NASA-NOAA20,Low,1
+2022,3,Empat Lawang,NASA-NOAA20,Medium,2
+2022,3,Kota Prabumulih,NASA-NOAA20,Medium,1
+2022,3,Lahat,NASA-MODIS,Low,2
+2022,3,Lahat,NASA-MODIS,Medium,4
+2022,3,Lahat,NASA-NOAA20,Medium,2
+2022,3,Muara Enim,NASA-MODIS,Medium,3
+2022,3,Muara Enim,NASA-NOAA20,Medium,12
+2022,3,Musi Banyuasin,NASA-MODIS,High,1
+2022,3,Musi Banyuasin,NASA-MODIS,Medium,9
+2022,3,Musi Banyuasin,NASA-NOAA20,Medium,29
+2022,3,Musi Rawas,NASA-MODIS,Medium,6
+2022,3,Musi Rawas,NASA-NOAA20,Medium,16
+2022,3,Musi Rawas Utara,NASA-MODIS,Medium,7
+2022,3,Musi Rawas Utara,NASA-NOAA20,Low,1
+2022,3,Musi Rawas Utara,NASA-NOAA20,Medium,27
+2022,3,Ogan Ilir,NASA-MODIS,Medium,1
+2022,3,Ogan Komering Ilir,NASA-MODIS,Low,2
+2022,3,Ogan Komering Ilir,NASA-MODIS,Medium,1
+2022,3,Ogan Komering Ilir,NASA-NOAA20,Medium,2
+2022,3,Ogan Komering Ulu,NASA-NOAA20,Low,1
+2022,3,Ogan Komering Ulu,NASA-NOAA20,Medium,2
+2022,3,Ogan Komering Ulu Selatan,NASA-MODIS,Medium,1
+2022,3,Ogan Komering Ulu Selatan,NASA-NOAA20,Medium,6
+2022,3,Ogan Komering Ulu Timur,NASA-NOAA20,Medium,3
+2022,3,Penukal Abab Lematang Ilir,NASA-MODIS,High,2
+2022,3,Penukal Abab Lematang Ilir,NASA-MODIS,Medium,2
+2022,3,Penukal Abab Lematang Ilir,NASA-NOAA20,Medium,16
+2022,4,Banyuasin,NASA-MODIS,Medium,2
+2022,4,Banyuasin,NASA-NOAA20,Medium,6
+2022,4,Empat Lawang,NASA-NOAA20,Medium,4
+2022,4,Kota Lubuklinggau,NASA-NOAA20,Medium,1
+2022,4,Kota Prabumulih,NASA-NOAA20,Medium,5
+2022,4,Lahat,NASA-MODIS,Medium,2
+2022,4,Lahat,NASA-NOAA20,Medium,1
+2022,4,Muara Enim,NASA-NOAA20,Low,1
+2022,4,Muara Enim,NASA-NOAA20,Medium,13
+2022,4,Musi Banyuasin,NASA-MODIS,High,1
+2022,4,Musi Banyuasin,NASA-MODIS,Medium,1
+2022,4,Musi Banyuasin,NASA-NOAA20,Medium,29
+2022,4,Musi Rawas,NASA-MODIS,Medium,1
+2022,4,Musi Rawas,NASA-NOAA20,Medium,16
+2022,4,Musi Rawas Utara,NASA-NOAA20,Medium,22
+2022,4,Ogan Ilir,NASA-NOAA20,Medium,2
+2022,4,Ogan Komering Ilir,NASA-MODIS,Low,1
+2022,4,Ogan Komering Ilir,NASA-MODIS,Medium,2
+2022,4,Ogan Komering Ilir,NASA-NOAA20,Medium,7
+2022,4,Ogan Komering Ulu,NASA-NOAA20,High,1
+2022,4,Ogan Komering Ulu,NASA-NOAA20,Medium,3
+2022,4,Ogan Komering Ulu Selatan,NASA-NOAA20,Medium,1
+2022,4,Ogan Komering Ulu Timur,NASA-NOAA20,Medium,2
+2022,4,Penukal Abab Lematang Ilir,NASA-MODIS,Medium,1
+2022,4,Penukal Abab Lematang Ilir,NASA-NOAA20,Medium,21
+2022,5,Banyuasin,NASA-MODIS,Low,1
+2022,5,Banyuasin,NASA-MODIS,Medium,4
+2022,5,Banyuasin,NASA-NOAA20,Medium,7
+2022,5,Empat Lawang,NASA-NOAA20,Medium,3
+2022,5,Kota Pagar Alam,NASA-NOAA20,Medium,2
+2022,5,Kota Palembang,NASA-MODIS,Medium,1
+2022,5,Kota Palembang,NASA-NOAA20,Medium,3
+2022,5,Kota Prabumulih,NASA-NOAA20,Medium,15
+2022,5,Lahat,NASA-MODIS,Medium,2
+2022,5,Lahat,NASA-NOAA20,Medium,6
+2022,5,Muara Enim,NASA-MODIS,Medium,4
+2022,5,Muara Enim,NASA-NOAA20,Medium,23
+2022,5,Musi Banyuasin,NASA-MODIS,High,1
+2022,5,Musi Banyuasin,NASA-MODIS,Medium,9
+2022,5,Musi Banyuasin,NASA-NOAA20,Medium,53
+2022,5,Musi Rawas,NASA-MODIS,High,2
+2022,5,Musi Rawas,NASA-MODIS,Medium,5
+2022,5,Musi Rawas,NASA-NOAA20,Medium,27
+2022,5,Musi Rawas Utara,NASA-MODIS,Medium,2
+2022,5,Musi Rawas Utara,NASA-NOAA20,Low,1
+2022,5,Musi Rawas Utara,NASA-NOAA20,Medium,28
+2022,5,Ogan Ilir,NASA-MODIS,Medium,1
+2022,5,Ogan Ilir,NASA-NOAA20,Medium,1
+2022,5,Ogan Komering Ilir,NASA-MODIS,High,1
+2022,5,Ogan Komering Ilir,NASA-MODIS,Low,1
+2022,5,Ogan Komering Ilir,NASA-MODIS,Medium,6
+2022,5,Ogan Komering Ilir,NASA-NOAA20,Medium,8
+2022,5,Ogan Komering Ulu,NASA-NOAA20,Medium,2
+2022,5,Ogan Komering Ulu Selatan,NASA-NOAA20,Medium,6
+2022,5,Ogan Komering Ulu Timur,NASA-NOAA20,Medium,6
+2022,5,Penukal Abab Lematang Ilir,NASA-MODIS,Medium,4
+2022,5,Penukal Abab Lematang Ilir,NASA-NOAA20,Medium,43
+2022,6,Banyuasin,NASA-MODIS,Medium,4
+2022,6,Banyuasin,NASA-NOAA20,Medium,10
+2022,6,Kota Lubuklinggau,NASA-NOAA20,Medium,1
+2022,6,Kota Prabumulih,NASA-NOAA20,Medium,7
+2022,6,Lahat,NASA-MODIS,Medium,1
+2022,6,Lahat,NASA-NOAA20,Medium,5
+2022,6,Muara Enim,NASA-MODIS,Medium,1
+2022,6,Muara Enim,NASA-NOAA20,Medium,15
+2022,6,Musi Banyuasin,NASA-MODIS,Medium,9
+2022,6,Musi Banyuasin,NASA-NOAA20,Low,1
+2022,6,Musi Banyuasin,NASA-NOAA20,Medium,38
+2022,6,Musi Rawas,NASA-NOAA20,Medium,32
+2022,6,Musi Rawas Utara,NASA-MODIS,Medium,6
+2022,6,Musi Rawas Utara,NASA-NOAA20,Low,2
+2022,6,Musi Rawas Utara,NASA-NOAA20,Medium,21
+2022,6,Ogan Ilir,NASA-NOAA20,Medium,7
+2022,6,Ogan Komering Ilir,NASA-MODIS,Low,1
+2022,6,Ogan Komering Ilir,NASA-MODIS,Medium,8
+2022,6,Ogan Komering Ilir,NASA-NOAA20,Medium,4
+2022,6,Ogan Komering Ulu,NASA-MODIS,Medium,1
+2022,6,Ogan Komering Ulu,NASA-NOAA20,Medium,4
+2022,6,Ogan Komering Ulu Timur,NASA-NOAA20,Medium,2
+2022,6,Penukal Abab Lematang Ilir,NASA-MODIS,Medium,3
+2022,6,Penukal Abab Lematang Ilir,NASA-NOAA20,Medium,20
+2022,7,Banyuasin,NASA-MODIS,Low,1
+2022,7,Banyuasin,NASA-MODIS,Medium,6
+2022,7,Empat Lawang,NASA-NOAA20,Medium,3
+2022,7,Lahat,NASA-MODIS,Medium,1
+2022,7,Lahat,NASA-NOAA20,Low,2
+2022,7,Lahat,NASA-NOAA20,Medium,4
+2022,7,Muara Enim,NASA-MODIS,Medium,3
+2022,7,Muara Enim,NASA-NOAA20,Medium,3
+2022,7,Musi Banyuasin,NASA-MODIS,High,3
+2022,7,Musi Banyuasin,NASA-MODIS,Low,1
+2022,7,Musi Banyuasin,NASA-MODIS,Medium,9
+2022,7,Musi Banyuasin,NASA-NOAA20,High,3
+2022,7,Musi Banyuasin,NASA-NOAA20,Medium,37
+2022,7,Musi Rawas,NASA-MODIS,Medium,2
+2022,7,Musi Rawas,NASA-NOAA20,Low,1
+2022,7,Musi Rawas,NASA-NOAA20,Medium,33
+2022,7,Musi Rawas Utara,NASA-MODIS,High,1
+2022,7,Musi Rawas Utara,NASA-MODIS,Low,2
+2022,7,Musi Rawas Utara,NASA-MODIS,Medium,7
+2022,7,Musi Rawas Utara,NASA-NOAA20,Medium,33
+2022,7,Ogan Ilir,NASA-NOAA20,Medium,3
+2022,7,Ogan Komering Ilir,NASA-MODIS,High,2
+2022,7,Ogan Komering Ilir,NASA-MODIS,Low,1
+2022,7,Ogan Komering Ilir,NASA-MODIS,Medium,11
+2022,7,Ogan Komering Ilir,NASA-NOAA20,Medium,12
+2022,7,Ogan Komering Ulu,NASA-MODIS,High,1
+2022,7,Ogan Komering Ulu,NASA-MODIS,Medium,3
+2022,7,Ogan Komering Ulu,NASA-NOAA20,Medium,9
+2022,7,Ogan Komering Ulu Selatan,NASA-MODIS,Medium,1
+2022,7,Ogan Komering Ulu Selatan,NASA-NOAA20,Medium,13
+2022,7,Ogan Komering Ulu Timur,NASA-MODIS,High,1
+2022,7,Ogan Komering Ulu Timur,NASA-MODIS,Medium,2
+2022,7,Ogan Komering Ulu Timur,NASA-NOAA20,Medium,3
+2022,7,Penukal Abab Lematang Ilir,NASA-MODIS,High,4
+2022,7,Penukal Abab Lematang Ilir,NASA-MODIS,Medium,2
+2022,7,Penukal Abab Lematang Ilir,NASA-NOAA20,Low,1
+2022,7,Penukal Abab Lematang Ilir,NASA-NOAA20,Medium,11
+2022,8,Banyuasin,NASA-MODIS,Low,1
+2022,8,Banyuasin,NASA-MODIS,Medium,4
+2022,8,Banyuasin,NASA-NOAA20,Medium,5
+2022,8,Empat Lawang,NASA-MODIS,Medium,5
+2022,8,Empat Lawang,NASA-NOAA20,Medium,15
+2022,8,Kota Lubuklinggau,NASA-MODIS,Medium,1
+2022,8,Kota Pagar Alam,NASA-MODIS,Medium,1
+2022,8,Kota Prabumulih,NASA-NOAA20,Medium,1
+2022,8,Lahat,NASA-MODIS,Medium,3
+2022,8,Lahat,NASA-NOAA20,Medium,8
+2022,8,Muara Enim,NASA-MODIS,Medium,2
+2022,8,Muara Enim,NASA-NOAA20,Medium,15
+2022,8,Musi Banyuasin,NASA-MODIS,High,4
+2022,8,Musi Banyuasin,NASA-MODIS,Low,1
+2022,8,Musi Banyuasin,NASA-MODIS,Medium,17
+2022,8,Musi Banyuasin,NASA-NOAA20,High,1
+2022,8,Musi Banyuasin,NASA-NOAA20,Medium,26
+2022,8,Musi Rawas,NASA-MODIS,High,1
+2022,8,Musi Rawas,NASA-MODIS,Medium,8
+2022,8,Musi Rawas,NASA-NOAA20,High,3
+2022,8,Musi Rawas,NASA-NOAA20,Medium,50
+2022,8,Musi Rawas Utara,NASA-MODIS,High,1
+2022,8,Musi Rawas Utara,NASA-MODIS,Medium,7
+2022,8,Musi Rawas Utara,NASA-NOAA20,High,1
+2022,8,Musi Rawas Utara,NASA-NOAA20,Low,1
+2022,8,Musi Rawas Utara,NASA-NOAA20,Medium,31
+2022,8,Ogan Ilir,NASA-MODIS,Medium,3
+2022,8,Ogan Ilir,NASA-NOAA20,Medium,5
+2022,8,Ogan Komering Ilir,NASA-MODIS,Low,2
+2022,8,Ogan Komering Ilir,NASA-MODIS,Medium,6
+2022,8,Ogan Komering Ilir,NASA-NOAA20,Medium,7
+2022,8,Ogan Komering Ulu,NASA-MODIS,Medium,4
+2022,8,Ogan Komering Ulu,NASA-NOAA20,High,1
+2022,8,Ogan Komering Ulu,NASA-NOAA20,Medium,18
+2022,8,Ogan Komering Ulu Selatan,NASA-MODIS,High,1
+2022,8,Ogan Komering Ulu Selatan,NASA-MODIS,Medium,1
+2022,8,Ogan Komering Ulu Selatan,NASA-NOAA20,Medium,12
+2022,8,Ogan Komering Ulu Timur,NASA-MODIS,Medium,1
+2022,8,Ogan Komering Ulu Timur,NASA-NOAA20,Medium,4
+2022,8,Penukal Abab Lematang Ilir,NASA-MODIS,High,1
+2022,8,Penukal Abab Lematang Ilir,NASA-MODIS,Medium,5
+2022,8,Penukal Abab Lematang Ilir,NASA-NOAA20,Medium,11
+2022,9,Banyuasin,NASA-MODIS,Medium,1
+2022,9,Banyuasin,NASA-NOAA20,Low,1
+2022,9,Banyuasin,NASA-NOAA20,Medium,5
+2022,9,Empat Lawang,NASA-MODIS,Medium,1
+2022,9,Empat Lawang,NASA-NOAA20,Medium,26
+2022,9,Lahat,NASA-MODIS,Medium,2
+2022,9,Lahat,NASA-NOAA20,Medium,4
+2022,9,Muara Enim,NASA-MODIS,Medium,1
+2022,9,Muara Enim,NASA-NOAA20,High,1
+2022,9,Muara Enim,NASA-NOAA20,Medium,9
+2022,9,Musi Banyuasin,NASA-MODIS,Low,1
+2022,9,Musi Banyuasin,NASA-MODIS,Medium,1
+2022,9,Musi Banyuasin,NASA-NOAA20,High,1
+2022,9,Musi Banyuasin,NASA-NOAA20,Low,3
+2022,9,Musi Banyuasin,NASA-NOAA20,Medium,23
+2022,9,Musi Rawas,NASA-MODIS,High,1
+2022,9,Musi Rawas,NASA-MODIS,Medium,6
+2022,9,Musi Rawas,NASA-NOAA20,High,2
+2022,9,Musi Rawas,NASA-NOAA20,Low,1
+2022,9,Musi Rawas,NASA-NOAA20,Medium,42
+2022,9,Musi Rawas Utara,NASA-MODIS,Medium,3
+2022,9,Musi Rawas Utara,NASA-NOAA20,High,1
+2022,9,Musi Rawas Utara,NASA-NOAA20,Low,1
+2022,9,Musi Rawas Utara,NASA-NOAA20,Medium,34
+2022,9,Ogan Ilir,NASA-NOAA20,Medium,3
+2022,9,Ogan Komering Ilir,NASA-MODIS,Low,2
+2022,9,Ogan Komering Ilir,NASA-MODIS,Medium,4
+2022,9,Ogan Komering Ilir,NASA-NOAA20,Low,1
+2022,9,Ogan Komering Ilir,NASA-NOAA20,Medium,14
+2022,9,Ogan Komering Ulu,NASA-MODIS,High,2
+2022,9,Ogan Komering Ulu,NASA-MODIS,Medium,5
+2022,9,Ogan Komering Ulu,NASA-NOAA20,Medium,19
+2022,9,Ogan Komering Ulu Selatan,NASA-MODIS,Medium,9
+2022,9,Ogan Komering Ulu Selatan,NASA-NOAA20,Medium,41
+2022,9,Ogan Komering Ulu Timur,NASA-NOAA20,Medium,8
+2022,9,Penukal Abab Lematang Ilir,NASA-NOAA20,Medium,7
+2022,10,Banyuasin,NASA-MODIS,Low,1
+2022,10,Banyuasin,NASA-NOAA20,Medium,5
+2022,10,Empat Lawang,NASA-NOAA20,Low,1
+2022,10,Empat Lawang,NASA-NOAA20,Medium,4
+2022,10,Lahat,NASA-MODIS,Low,1
+2022,10,Lahat,NASA-MODIS,Medium,2
+2022,10,Muara Enim,NASA-NOAA20,Medium,1
+2022,10,Musi Banyuasin,NASA-MODIS,Medium,1
+2022,10,Musi Banyuasin,NASA-NOAA20,Medium,9
+2022,10,Musi Rawas,NASA-MODIS,Medium,3
+2022,10,Musi Rawas,NASA-NOAA20,Low,13
+2022,10,Musi Rawas,NASA-NOAA20,Medium,7
+2022,10,Musi Rawas Utara,NASA-NOAA20,Medium,1
+2022,10,Ogan Ilir,NASA-NOAA20,Medium,1
+2022,10,Ogan Komering Ilir,NASA-NOAA20,Medium,4
+2022,10,Ogan Komering Ulu,NASA-NOAA20,Medium,9
+2022,10,Ogan Komering Ulu Selatan,NASA-MODIS,High,1
+2022,10,Ogan Komering Ulu Selatan,NASA-MODIS,Medium,6
+2022,10,Ogan Komering Ulu Selatan,NASA-NOAA20,Low,1
+2022,10,Ogan Komering Ulu Selatan,NASA-NOAA20,Medium,18
+2022,10,Ogan Komering Ulu Timur,NASA-NOAA20,Medium,3
+2022,10,Penukal Abab Lematang Ilir,NASA-NOAA20,Medium,1
+2022,11,Banyuasin,NASA-MODIS,Medium,1
+2022,11,Empat Lawang,NASA-MODIS,Medium,1
+2022,11,Empat Lawang,NASA-NOAA20,Medium,4
+2022,11,Kota Lubuklinggau,NASA-NOAA20,Medium,4
+2022,11,Lahat,NASA-NOAA20,Medium,2
+2022,11,Muara Enim,NASA-NOAA20,Medium,6
+2022,11,Musi Banyuasin,NASA-MODIS,Medium,3
+2022,11,Musi Banyuasin,NASA-NOAA20,Medium,10
+2022,11,Musi Rawas,NASA-MODIS,Medium,2
+2022,11,Musi Rawas,NASA-NOAA20,Medium,18
+2022,11,Musi Rawas Utara,NASA-NOAA20,Medium,13
+2022,11,Ogan Ilir,NASA-NOAA20,Medium,1
+2022,11,Ogan Komering Ilir,NASA-MODIS,Medium,1
+2022,11,Ogan Komering Ulu,NASA-NOAA20,Medium,3
+2022,11,Ogan Komering Ulu Selatan,NASA-NOAA20,High,2
+2022,11,Ogan Komering Ulu Selatan,NASA-NOAA20,Medium,3
+2022,11,Ogan Komering Ulu Timur,NASA-MODIS,Medium,1
+2022,11,Ogan Komering Ulu Timur,NASA-NOAA20,Medium,1
+2022,11,Penukal Abab Lematang Ilir,NASA-MODIS,Medium,2
+2022,11,Penukal Abab Lematang Ilir,NASA-NOAA20,Medium,3
+2022,12,Empat Lawang,NASA-NOAA20,Medium,1
+2022,12,Kota Lubuklinggau,NASA-NOAA20,Medium,2
+2022,12,Kota Pagar Alam,NASA-MODIS,Low,1
+2022,12,Lahat,NASA-MODIS,Low,1
+2022,12,Lahat,NASA-NOAA20,Medium,1
+2022,12,Muara Enim,NASA-NOAA20,Medium,5
+2022,12,Musi Banyuasin,NASA-MODIS,High,1
+2022,12,Musi Banyuasin,NASA-MODIS,Medium,2
+2022,12,Musi Banyuasin,NASA-NOAA20,Medium,5
+2022,12,Musi Rawas,NASA-MODIS,High,1
+2022,12,Musi Rawas,NASA-MODIS,Medium,1
+2022,12,Musi Rawas,NASA-NOAA20,Medium,16
+2022,12,Musi Rawas Utara,NASA-MODIS,High,1
+2022,12,Musi Rawas Utara,NASA-MODIS,Medium,1
+2022,12,Musi Rawas Utara,NASA-NOAA20,Medium,5
+2022,12,Ogan Ilir,NASA-NOAA20,Medium,2
+2022,12,Ogan Komering Ilir,NASA-MODIS,Medium,1
+2022,12,Ogan Komering Ilir,NASA-NOAA20,Medium,1
+2022,12,Ogan Komering Ulu,NASA-MODIS,Medium,1
+2022,12,Ogan Komering Ulu,NASA-NOAA20,Medium,4
+2022,12,Ogan Komering Ulu Selatan,NASA-NOAA20,Medium,1
+2022,12,Ogan Komering Ulu Timur,NASA-NOAA20,Medium,1
+2022,12,Penukal Abab Lematang Ilir,NASA-NOAA20,Medium,6
+2023,1,Empat Lawang,NASA-NOAA20,Medium,2
+2023,1,Lahat,NASA-NOAA20,Medium,1
+2023,1,Musi Banyuasin,NASA-MODIS,Medium,1
+2023,1,Musi Banyuasin,NASA-NOAA20,Medium,5
+2023,1,Musi Rawas,NASA-NOAA20,Medium,13
+2023,1,Musi Rawas Utara,NASA-MODIS,Medium,1
+2023,1,Musi Rawas Utara,NASA-NOAA20,Medium,4
+2023,1,Ogan Komering Ilir,NASA-MODIS,Medium,1
+2023,1,Ogan Komering Ilir,NASA-NOAA20,Medium,7
+2023,1,Ogan Komering Ulu,NASA-NOAA20,Medium,1
+2023,2,Banyuasin,NASA-NOAA20,Medium,4
+2023,2,Empat Lawang,NASA-MODIS,High,1
+2023,2,Empat Lawang,NASA-MODIS,Medium,3
+2023,2,Kota Prabumulih,NASA-NOAA20,Medium,1
+2023,2,Lahat,NASA-MODIS,Medium,2
+2023,2,Lahat,NASA-NOAA20,Medium,4
+2023,2,Muara Enim,NASA-NOAA20,Medium,2
+2023,2,Musi Banyuasin,NASA-MODIS,Medium,1
+2023,2,Musi Banyuasin,NASA-NOAA20,Low,1
+2023,2,Musi Banyuasin,NASA-NOAA20,Medium,10
+2023,2,Musi Rawas,NASA-MODIS,High,1
+2023,2,Musi Rawas,NASA-NOAA20,Medium,20
+2023,2,Musi Rawas Utara,NASA-MODIS,Medium,1
+2023,2,Musi Rawas Utara,NASA-NOAA20,Low,2
+2023,2,Musi Rawas Utara,NASA-NOAA20,Medium,9
+2023,2,Ogan Komering Ilir,NASA-NOAA20,Medium,2
+2023,2,Ogan Komering Ulu,NASA-NOAA20,Low,1
+2023,2,Ogan Komering Ulu,NASA-NOAA20,Medium,1
+2023,2,Ogan Komering Ulu Selatan,NASA-MODIS,Medium,2
+2023,2,Penukal Abab Lematang Ilir,NASA-NOAA20,Medium,2
+2023,3,Banyuasin,NASA-NOAA20,Medium,11
+2023,3,Empat Lawang,NASA-NOAA20,Medium,1
+2023,3,Kota Lubuklinggau,NASA-MODIS,Medium,1
+2023,3,Kota Palembang,NASA-NOAA20,Medium,1
+2023,3,Kota Prabumulih,NASA-NOAA20,Medium,1
+2023,3,Lahat,NASA-NOAA20,Medium,4
+2023,3,Muara Enim,NASA-NOAA20,Medium,8
+2023,3,Musi Banyuasin,NASA-MODIS,Medium,1
+2023,3,Musi Banyuasin,NASA-NOAA20,Low,1
+2023,3,Musi Banyuasin,NASA-NOAA20,Medium,27
+2023,3,Musi Rawas,NASA-NOAA20,Medium,6
+2023,3,Musi Rawas Utara,NASA-NOAA20,Low,2
+2023,3,Musi Rawas Utara,NASA-NOAA20,Medium,21
+2023,3,Ogan Ilir,NASA-NOAA20,Medium,3
+2023,3,Ogan Komering Ilir,NASA-MODIS,Medium,8
+2023,3,Ogan Komering Ilir,NASA-NOAA20,Medium,3
+2023,3,Ogan Komering Ulu,NASA-MODIS,Medium,1
+2023,3,Ogan Komering Ulu,NASA-NOAA20,Medium,1
+2023,3,Ogan Komering Ulu Selatan,NASA-NOAA20,Medium,2
+2023,3,Penukal Abab Lematang Ilir,NASA-MODIS,Medium,1
+2023,3,Penukal Abab Lematang Ilir,NASA-NOAA20,Medium,4
+2023,4,Banyuasin,NASA-MODIS,Medium,1
+2023,4,Banyuasin,NASA-NOAA20,Medium,4
+2023,4,Empat Lawang,NASA-MODIS,Medium,2
+2023,4,Empat Lawang,NASA-NOAA20,Medium,12
+2023,4,Kota Lubuklinggau,NASA-NOAA20,Medium,1
+2023,4,Kota Pagar Alam,NASA-NOAA20,Medium,1
+2023,4,Kota Palembang,NASA-NOAA20,Medium,1
+2023,4,Kota Prabumulih,NASA-NOAA20,Medium,4
+2023,4,Lahat,NASA-MODIS,High,2
+2023,4,Lahat,NASA-MODIS,Medium,2
+2023,4,Lahat,NASA-NOAA20,Low,2
+2023,4,Lahat,NASA-NOAA20,Medium,8
+2023,4,Muara Enim,NASA-MODIS,Medium,3
+2023,4,Muara Enim,NASA-NOAA20,Medium,16
+2023,4,Musi Banyuasin,NASA-MODIS,High,1
+2023,4,Musi Banyuasin,NASA-MODIS,Low,1
+2023,4,Musi Banyuasin,NASA-MODIS,Medium,5
+2023,4,Musi Banyuasin,NASA-NOAA20,High,1
+2023,4,Musi Banyuasin,NASA-NOAA20,Medium,36
+2023,4,Musi Rawas,NASA-MODIS,Low,1
+2023,4,Musi Rawas,NASA-MODIS,Medium,1
+2023,4,Musi Rawas,NASA-NOAA20,Low,1
+2023,4,Musi Rawas,NASA-NOAA20,Medium,53
+2023,4,Musi Rawas Utara,NASA-MODIS,Medium,8
+2023,4,Musi Rawas Utara,NASA-NOAA20,High,1
+2023,4,Musi Rawas Utara,NASA-NOAA20,Low,1
+2023,4,Musi Rawas Utara,NASA-NOAA20,Medium,38
+2023,4,Ogan Ilir,NASA-NOAA20,Medium,6
+2023,4,Ogan Komering Ilir,NASA-NOAA20,Medium,4
+2023,4,Ogan Komering Ulu,NASA-MODIS,Medium,1
+2023,4,Ogan Komering Ulu,NASA-NOAA20,High,1
+2023,4,Ogan Komering Ulu,NASA-NOAA20,Medium,7
+2023,4,Ogan Komering Ulu Selatan,NASA-NOAA20,Medium,10
+2023,4,Ogan Komering Ulu Timur,NASA-NOAA20,Medium,2
+2023,4,Penukal Abab Lematang Ilir,NASA-MODIS,High,2
+2023,4,Penukal Abab Lematang Ilir,NASA-MODIS,Medium,5
+2023,4,Penukal Abab Lematang Ilir,NASA-NOAA20,Medium,5
+2023,5,Banyuasin,NASA-NOAA20,Medium,13
+2023,5,Empat Lawang,NASA-MODIS,Medium,2
+2023,5,Empat Lawang,NASA-NOAA20,Medium,4
+2023,5,Kota Palembang,NASA-MODIS,Low,1
+2023,5,Kota Palembang,NASA-MODIS,Medium,1
+2023,5,Kota Prabumulih,NASA-NOAA20,Medium,4
+2023,5,Lahat,NASA-MODIS,Low,1
+2023,5,Lahat,NASA-MODIS,Medium,1
+2023,5,Lahat,NASA-NOAA20,Low,1
+2023,5,Lahat,NASA-NOAA20,Medium,13
+2023,5,Muara Enim,NASA-MODIS,Medium,1
+2023,5,Muara Enim,NASA-NOAA20,Medium,13
+2023,5,Musi Banyuasin,NASA-MODIS,High,2
+2023,5,Musi Banyuasin,NASA-MODIS,Medium,10
+2023,5,Musi Banyuasin,NASA-NOAA20,Medium,39
+2023,5,Musi Rawas,NASA-MODIS,Medium,8
+2023,5,Musi Rawas,NASA-NOAA20,Medium,30
+2023,5,Musi Rawas Utara,NASA-MODIS,Medium,7
+2023,5,Musi Rawas Utara,NASA-NOAA20,High,4
+2023,5,Musi Rawas Utara,NASA-NOAA20,Low,1
+2023,5,Musi Rawas Utara,NASA-NOAA20,Medium,52
+2023,5,Ogan Ilir,NASA-NOAA20,Medium,3
+2023,5,Ogan Komering Ilir,NASA-MODIS,Low,2
+2023,5,Ogan Komering Ilir,NASA-MODIS,Medium,3
+2023,5,Ogan Komering Ilir,NASA-NOAA20,Medium,10
+2023,5,Ogan Komering Ulu,NASA-NOAA20,Medium,7
+2023,5,Ogan Komering Ulu Selatan,NASA-NOAA20,Medium,2
+2023,5,Ogan Komering Ulu Timur,NASA-MODIS,Medium,1
+2023,5,Ogan Komering Ulu Timur,NASA-NOAA20,Medium,6
+2023,5,Penukal Abab Lematang Ilir,NASA-MODIS,High,5
+2023,5,Penukal Abab Lematang Ilir,NASA-MODIS,Medium,4
+2023,5,Penukal Abab Lematang Ilir,NASA-NOAA20,Medium,24
+2023,6,Banyuasin,NASA-NOAA20,Medium,11
+2023,6,Empat Lawang,NASA-NOAA20,Medium,4
+2023,6,Kota Prabumulih,NASA-NOAA20,Medium,4
+2023,6,Lahat,NASA-MODIS,Medium,4
+2023,6,Lahat,NASA-NOAA20,Medium,16
+2023,6,Muara Enim,NASA-NOAA20,Medium,18
+2023,6,Musi Banyuasin,NASA-MODIS,High,1
+2023,6,Musi Banyuasin,NASA-MODIS,Low,2
+2023,6,Musi Banyuasin,NASA-MODIS,Medium,21
+2023,6,Musi Banyuasin,NASA-NOAA20,High,2
+2023,6,Musi Banyuasin,NASA-NOAA20,Medium,65
+2023,6,Musi Rawas,NASA-MODIS,Medium,2
+2023,6,Musi Rawas,NASA-NOAA20,High,1
+2023,6,Musi Rawas,NASA-NOAA20,Medium,6
+2023,6,Musi Rawas Utara,NASA-MODIS,High,1
+2023,6,Musi Rawas Utara,NASA-MODIS,Medium,7
+2023,6,Musi Rawas Utara,NASA-NOAA20,Medium,13
+2023,6,Ogan Ilir,NASA-MODIS,Medium,1
+2023,6,Ogan Ilir,NASA-NOAA20,Medium,9
+2023,6,Ogan Komering Ilir,NASA-MODIS,High,1
+2023,6,Ogan Komering Ilir,NASA-MODIS,Low,5
+2023,6,Ogan Komering Ilir,NASA-MODIS,Medium,8
+2023,6,Ogan Komering Ilir,NASA-NOAA20,Medium,16
+2023,6,Ogan Komering Ulu,NASA-NOAA20,Medium,5
+2023,6,Ogan Komering Ulu Selatan,NASA-NOAA20,Medium,10
+2023,6,Ogan Komering Ulu Timur,NASA-MODIS,Medium,1
+2023,6,Ogan Komering Ulu Timur,NASA-NOAA20,Medium,3
+2023,6,Penukal Abab Lematang Ilir,NASA-MODIS,High,1
+2023,6,Penukal Abab Lematang Ilir,NASA-NOAA20,Medium,9
+2023,7,Banyuasin,NASA-NOAA20,High,3
+2023,7,Banyuasin,NASA-NOAA20,Medium,17
+2023,7,Empat Lawang,NASA-MODIS,Medium,3
+2023,7,Empat Lawang,NASA-NOAA20,Medium,10
+2023,7,Kota Lubuklinggau,NASA-MODIS,Medium,1
+2023,7,Kota Pagar Alam,NASA-NOAA20,Medium,1
+2023,7,Kota Palembang,NASA-NOAA20,Medium,1
+2023,7,Lahat,NASA-MODIS,Medium,2
+2023,7,Lahat,NASA-NOAA20,Medium,3
+2023,7,Muara Enim,NASA-MODIS,Medium,3
+2023,7,Muara Enim,NASA-NOAA20,Medium,11
+2023,7,Musi Banyuasin,NASA-MODIS,High,1
+2023,7,Musi Banyuasin,NASA-MODIS,Medium,6
+2023,7,Musi Banyuasin,NASA-NOAA20,Medium,22
+2023,7,Musi Rawas,NASA-MODIS,Medium,3
+2023,7,Musi Rawas,NASA-NOAA20,High,1
+2023,7,Musi Rawas,NASA-NOAA20,Medium,9
+2023,7,Musi Rawas Utara,NASA-MODIS,Medium,6
+2023,7,Musi Rawas Utara,NASA-NOAA20,Medium,6
+2023,7,Ogan Ilir,NASA-MODIS,Medium,6
+2023,7,Ogan Ilir,NASA-NOAA20,Medium,7
+2023,7,Ogan Komering Ilir,NASA-MODIS,High,3
+2023,7,Ogan Komering Ilir,NASA-MODIS,Low,2
+2023,7,Ogan Komering Ilir,NASA-MODIS,Medium,12
+2023,7,Ogan Komering Ilir,NASA-NOAA20,High,7
+2023,7,Ogan Komering Ilir,NASA-NOAA20,Medium,32
+2023,7,Ogan Komering Ulu,NASA-NOAA20,Medium,1
+2023,7,Ogan Komering Ulu Selatan,NASA-MODIS,Medium,1
+2023,7,Ogan Komering Ulu Selatan,NASA-NOAA20,Medium,3
+2023,7,Ogan Komering Ulu Timur,NASA-MODIS,High,2
+2023,7,Ogan Komering Ulu Timur,NASA-MODIS,Medium,4
+2023,7,Ogan Komering Ulu Timur,NASA-NOAA20,Medium,4
+2023,7,Penukal Abab Lematang Ilir,NASA-MODIS,Low,1
+2023,7,Penukal Abab Lematang Ilir,NASA-NOAA20,Medium,5
+2023,8,Banyuasin,NASA-MODIS,High,1
+2023,8,Banyuasin,NASA-MODIS,Low,1
+2023,8,Banyuasin,NASA-MODIS,Medium,8
+2023,8,Banyuasin,NASA-NOAA20,Medium,82
+2023,8,Empat Lawang,NASA-MODIS,Medium,5
+2023,8,Empat Lawang,NASA-NOAA20,Medium,21
+2023,8,Kota Lubuklinggau,NASA-MODIS,Medium,2
+2023,8,Kota Pagar Alam,NASA-NOAA20,Medium,1
+2023,8,Kota Palembang,NASA-NOAA20,Medium,2
+2023,8,Lahat,NASA-MODIS,High,2
+2023,8,Lahat,NASA-MODIS,Low,1
+2023,8,Lahat,NASA-MODIS,Medium,18
+2023,8,Lahat,NASA-NOAA20,Low,3
+2023,8,Lahat,NASA-NOAA20,Medium,74
+2023,8,Muara Enim,NASA-MODIS,Medium,6
+2023,8,Muara Enim,NASA-NOAA20,Low,2
+2023,8,Muara Enim,NASA-NOAA20,Medium,40
+2023,8,Musi Banyuasin,NASA-MODIS,High,5
+2023,8,Musi Banyuasin,NASA-MODIS,Medium,9
+2023,8,Musi Banyuasin,NASA-NOAA20,Low,1
+2023,8,Musi Banyuasin,NASA-NOAA20,Medium,88
+2023,8,Musi Rawas,NASA-MODIS,High,1
+2023,8,Musi Rawas,NASA-MODIS,Medium,10
+2023,8,Musi Rawas,NASA-NOAA20,High,3
+2023,8,Musi Rawas,NASA-NOAA20,Low,1
+2023,8,Musi Rawas,NASA-NOAA20,Medium,82
+2023,8,Musi Rawas Utara,NASA-MODIS,High,1
+2023,8,Musi Rawas Utara,NASA-MODIS,Medium,8
+2023,8,Musi Rawas Utara,NASA-NOAA20,High,1
+2023,8,Musi Rawas Utara,NASA-NOAA20,Medium,72
+2023,8,Ogan Ilir,NASA-MODIS,High,3
+2023,8,Ogan Ilir,NASA-MODIS,Low,2
+2023,8,Ogan Ilir,NASA-MODIS,Medium,17
+2023,8,Ogan Ilir,NASA-NOAA20,High,2
+2023,8,Ogan Ilir,NASA-NOAA20,Low,2
+2023,8,Ogan Ilir,NASA-NOAA20,Medium,54
+2023,8,Ogan Komering Ilir,NASA-MODIS,High,6
+2023,8,Ogan Komering Ilir,NASA-MODIS,Low,5
+2023,8,Ogan Komering Ilir,NASA-MODIS,Medium,49
+2023,8,Ogan Komering Ilir,NASA-NOAA20,High,7
+2023,8,Ogan Komering Ilir,NASA-NOAA20,Low,9
+2023,8,Ogan Komering Ilir,NASA-NOAA20,Medium,219
+2023,8,Ogan Komering Ulu,NASA-MODIS,High,2
+2023,8,Ogan Komering Ulu,NASA-MODIS,Medium,8
+2023,8,Ogan Komering Ulu,NASA-NOAA20,High,1
+2023,8,Ogan Komering Ulu,NASA-NOAA20,Low,1
+2023,8,Ogan Komering Ulu,NASA-NOAA20,Medium,43
+2023,8,Ogan Komering Ulu Selatan,NASA-MODIS,Medium,1
+2023,8,Ogan Komering Ulu Selatan,NASA-NOAA20,High,1
+2023,8,Ogan Komering Ulu Selatan,NASA-NOAA20,Medium,25
+2023,8,Ogan Komering Ulu Timur,NASA-MODIS,High,1
+2023,8,Ogan Komering Ulu Timur,NASA-MODIS,Medium,3
+2023,8,Ogan Komering Ulu Timur,NASA-NOAA20,Low,2
+2023,8,Ogan Komering Ulu Timur,NASA-NOAA20,Medium,12
+2023,8,Penukal Abab Lematang Ilir,NASA-MODIS,Medium,4
+2023,8,Penukal Abab Lematang Ilir,NASA-NOAA20,Medium,16
+2023,9,Banyuasin,NASA-MODIS,High,35
+2023,9,Banyuasin,NASA-MODIS,Low,10
+2023,9,Banyuasin,NASA-MODIS,Medium,133
+2023,9,Banyuasin,NASA-NOAA20,High,34
+2023,9,Banyuasin,NASA-NOAA20,Low,56
+2023,9,Banyuasin,NASA-NOAA20,Medium,650
+2023,9,Empat Lawang,NASA-MODIS,High,1
+2023,9,Empat Lawang,NASA-MODIS,Low,1
+2023,9,Empat Lawang,NASA-MODIS,Medium,17
+2023,9,Empat Lawang,NASA-NOAA20,High,1
+2023,9,Empat Lawang,NASA-NOAA20,Low,6
+2023,9,Empat Lawang,NASA-NOAA20,Medium,38
+2023,9,Kota Lubuklinggau,NASA-MODIS,Medium,1
+2023,9,Kota Lubuklinggau,NASA-NOAA20,Medium,11
+2023,9,Kota Palembang,NASA-MODIS,Low,1
+2023,9,Kota Palembang,NASA-MODIS,Medium,2
+2023,9,Kota Palembang,NASA-NOAA20,Medium,17
+2023,9,Kota Prabumulih,NASA-MODIS,Medium,1
+2023,9,Kota Prabumulih,NASA-NOAA20,Medium,5
+2023,9,Lahat,NASA-MODIS,High,11
+2023,9,Lahat,NASA-MODIS,Low,1
+2023,9,Lahat,NASA-MODIS,Medium,46
+2023,9,Lahat,NASA-NOAA20,High,5
+2023,9,Lahat,NASA-NOAA20,Low,12
+2023,9,Lahat,NASA-NOAA20,Medium,167
+2023,9,Muara Enim,NASA-MODIS,High,25
+2023,9,Muara Enim,NASA-MODIS,Low,2
+2023,9,Muara Enim,NASA-MODIS,Medium,30
+2023,9,Muara Enim,NASA-NOAA20,High,13
+2023,9,Muara Enim,NASA-NOAA20,Low,11
+2023,9,Muara Enim,NASA-NOAA20,Medium,279
+2023,9,Musi Banyuasin,NASA-MODIS,High,58
+2023,9,Musi Banyuasin,NASA-MODIS,Low,11
+2023,9,Musi Banyuasin,NASA-MODIS,Medium,119
+2023,9,Musi Banyuasin,NASA-NOAA20,High,25
+2023,9,Musi Banyuasin,NASA-NOAA20,Low,32
+2023,9,Musi Banyuasin,NASA-NOAA20,Medium,656
+2023,9,Musi Rawas,NASA-MODIS,High,7
+2023,9,Musi Rawas,NASA-MODIS,Medium,29
+2023,9,Musi Rawas,NASA-NOAA20,High,15
+2023,9,Musi Rawas,NASA-NOAA20,Low,3
+2023,9,Musi Rawas,NASA-NOAA20,Medium,149
+2023,9,Musi Rawas Utara,NASA-MODIS,High,22
+2023,9,Musi Rawas Utara,NASA-MODIS,Low,1
+2023,9,Musi Rawas Utara,NASA-MODIS,Medium,48
+2023,9,Musi Rawas Utara,NASA-NOAA20,High,13
+2023,9,Musi Rawas Utara,NASA-NOAA20,Low,12
+2023,9,Musi Rawas Utara,NASA-NOAA20,Medium,258
+2023,9,Ogan Ilir,NASA-MODIS,High,30
+2023,9,Ogan Ilir,NASA-MODIS,Low,3
+2023,9,Ogan Ilir,NASA-MODIS,Medium,76
+2023,9,Ogan Ilir,NASA-NOAA20,High,23
+2023,9,Ogan Ilir,NASA-NOAA20,Low,26
+2023,9,Ogan Ilir,NASA-NOAA20,Medium,330
+2023,9,Ogan Komering Ilir,NASA-MODIS,High,495
+2023,9,Ogan Komering Ilir,NASA-MODIS,Low,100
+2023,9,Ogan Komering Ilir,NASA-MODIS,Medium,773
+2023,9,Ogan Komering Ilir,NASA-NOAA20,High,229
+2023,9,Ogan Komering Ilir,NASA-NOAA20,Low,202
+2023,9,Ogan Komering Ilir,NASA-NOAA20,Medium,4855
+2023,9,Ogan Komering Ulu,NASA-MODIS,High,8
+2023,9,Ogan Komering Ulu,NASA-MODIS,Low,4
+2023,9,Ogan Komering Ulu,NASA-MODIS,Medium,33
+2023,9,Ogan Komering Ulu,NASA-NOAA20,High,5
+2023,9,Ogan Komering Ulu,NASA-NOAA20,Low,36
+2023,9,Ogan Komering Ulu,NASA-NOAA20,Medium,182
+2023,9,Ogan Komering Ulu Selatan,NASA-MODIS,High,1
+2023,9,Ogan Komering Ulu Selatan,NASA-MODIS,Low,1
+2023,9,Ogan Komering Ulu Selatan,NASA-MODIS,Medium,9
+2023,9,Ogan Komering Ulu Selatan,NASA-NOAA20,High,1
+2023,9,Ogan Komering Ulu Selatan,NASA-NOAA20,Low,1
+2023,9,Ogan Komering Ulu Selatan,NASA-NOAA20,Medium,53
+2023,9,Ogan Komering Ulu Timur,NASA-MODIS,High,17
+2023,9,Ogan Komering Ulu Timur,NASA-MODIS,Low,2
+2023,9,Ogan Komering Ulu Timur,NASA-MODIS,Medium,32
+2023,9,Ogan Komering Ulu Timur,NASA-NOAA20,High,8
+2023,9,Ogan Komering Ulu Timur,NASA-NOAA20,Low,11
+2023,9,Ogan Komering Ulu Timur,NASA-NOAA20,Medium,203
+2023,9,Penukal Abab Lematang Ilir,NASA-MODIS,High,12
+2023,9,Penukal Abab Lematang Ilir,NASA-MODIS,Low,1
+2023,9,Penukal Abab Lematang Ilir,NASA-MODIS,Medium,19
+2023,9,Penukal Abab Lematang Ilir,NASA-NOAA20,High,4
+2023,9,Penukal Abab Lematang Ilir,NASA-NOAA20,Low,11
+2023,9,Penukal Abab Lematang Ilir,NASA-NOAA20,Medium,112
+2023,10,Banyuasin,NASA-MODIS,High,54
+2023,10,Banyuasin,NASA-MODIS,Low,14
+2023,10,Banyuasin,NASA-MODIS,Medium,112
+2023,10,Banyuasin,NASA-NOAA20,High,40
+2023,10,Banyuasin,NASA-NOAA20,Low,121
+2023,10,Banyuasin,NASA-NOAA20,Medium,1098
+2023,10,Empat Lawang,NASA-MODIS,High,1
+2023,10,Empat Lawang,NASA-MODIS,Medium,11
+2023,10,Empat Lawang,NASA-NOAA20,High,4
+2023,10,Empat Lawang,NASA-NOAA20,Low,3
+2023,10,Empat Lawang,NASA-NOAA20,Medium,34
+2023,10,Kota Lubuklinggau,NASA-MODIS,High,1
+2023,10,Kota Lubuklinggau,NASA-MODIS,Medium,3
+2023,10,Kota Lubuklinggau,NASA-NOAA20,Low,1
+2023,10,Kota Lubuklinggau,NASA-NOAA20,Medium,5
+2023,10,Kota Pagar Alam,NASA-NOAA20,Medium,2
+2023,10,Kota Palembang,NASA-MODIS,Medium,4
+2023,10,Kota Palembang,NASA-NOAA20,High,3
+2023,10,Kota Palembang,NASA-NOAA20,Low,2
+2023,10,Kota Palembang,NASA-NOAA20,Medium,20
+2023,10,Kota Prabumulih,NASA-MODIS,Medium,1
+2023,10,Kota Prabumulih,NASA-NOAA20,Low,1
+2023,10,Kota Prabumulih,NASA-NOAA20,Medium,20
+2023,10,Lahat,NASA-MODIS,High,4
+2023,10,Lahat,NASA-MODIS,Medium,19
+2023,10,Lahat,NASA-NOAA20,High,2
+2023,10,Lahat,NASA-NOAA20,Low,12
+2023,10,Lahat,NASA-NOAA20,Medium,136
+2023,10,Muara Enim,NASA-MODIS,High,6
+2023,10,Muara Enim,NASA-MODIS,Low,4
+2023,10,Muara Enim,NASA-MODIS,Medium,52
+2023,10,Muara Enim,NASA-NOAA20,High,6
+2023,10,Muara Enim,NASA-NOAA20,Low,21
+2023,10,Muara Enim,NASA-NOAA20,Medium,256
+2023,10,Musi Banyuasin,NASA-MODIS,High,128
+2023,10,Musi Banyuasin,NASA-MODIS,Low,29
+2023,10,Musi Banyuasin,NASA-MODIS,Medium,190
+2023,10,Musi Banyuasin,NASA-NOAA20,High,53
+2023,10,Musi Banyuasin,NASA-NOAA20,Low,62
+2023,10,Musi Banyuasin,NASA-NOAA20,Medium,1433
+2023,10,Musi Rawas,NASA-MODIS,High,21
+2023,10,Musi Rawas,NASA-MODIS,Low,1
+2023,10,Musi Rawas,NASA-MODIS,Medium,33
+2023,10,Musi Rawas,NASA-NOAA20,High,4
+2023,10,Musi Rawas,NASA-NOAA20,Low,8
+2023,10,Musi Rawas,NASA-NOAA20,Medium,224
+2023,10,Musi Rawas Utara,NASA-MODIS,High,30
+2023,10,Musi Rawas Utara,NASA-MODIS,Low,2
+2023,10,Musi Rawas Utara,NASA-MODIS,Medium,95
+2023,10,Musi Rawas Utara,NASA-NOAA20,High,9
+2023,10,Musi Rawas Utara,NASA-NOAA20,Low,70
+2023,10,Musi Rawas Utara,NASA-NOAA20,Medium,516
+2023,10,Ogan Ilir,NASA-MODIS,High,20
+2023,10,Ogan Ilir,NASA-MODIS,Low,2
+2023,10,Ogan Ilir,NASA-MODIS,Medium,60
+2023,10,Ogan Ilir,NASA-NOAA20,High,8
+2023,10,Ogan Ilir,NASA-NOAA20,Low,27
+2023,10,Ogan Ilir,NASA-NOAA20,Medium,348
+2023,10,Ogan Komering Ilir,NASA-MODIS,High,741
+2023,10,Ogan Komering Ilir,NASA-MODIS,Low,183
+2023,10,Ogan Komering Ilir,NASA-MODIS,Medium,1264
+2023,10,Ogan Komering Ilir,NASA-NOAA20,High,307
+2023,10,Ogan Komering Ilir,NASA-NOAA20,Low,738
+2023,10,Ogan Komering Ilir,NASA-NOAA20,Medium,9613
+2023,10,Ogan Komering Ulu,NASA-MODIS,High,3
+2023,10,Ogan Komering Ulu,NASA-MODIS,Low,5
+2023,10,Ogan Komering Ulu,NASA-MODIS,Medium,29
+2023,10,Ogan Komering Ulu,NASA-NOAA20,High,4
+2023,10,Ogan Komering Ulu,NASA-NOAA20,Low,14
+2023,10,Ogan Komering Ulu,NASA-NOAA20,Medium,194
+2023,10,Ogan Komering Ulu Selatan,NASA-MODIS,High,1
+2023,10,Ogan Komering Ulu Selatan,NASA-MODIS,Medium,15
+2023,10,Ogan Komering Ulu Selatan,NASA-NOAA20,Low,8
+2023,10,Ogan Komering Ulu Selatan,NASA-NOAA20,Medium,120
+2023,10,Ogan Komering Ulu Timur,NASA-MODIS,High,20
+2023,10,Ogan Komering Ulu Timur,NASA-MODIS,Low,5
+2023,10,Ogan Komering Ulu Timur,NASA-MODIS,Medium,45
+2023,10,Ogan Komering Ulu Timur,NASA-NOAA20,High,5
+2023,10,Ogan Komering Ulu Timur,NASA-NOAA20,Low,62
+2023,10,Ogan Komering Ulu Timur,NASA-NOAA20,Medium,364
+2023,10,Penukal Abab Lematang Ilir,NASA-MODIS,High,5
+2023,10,Penukal Abab Lematang Ilir,NASA-MODIS,Low,2
+2023,10,Penukal Abab Lematang Ilir,NASA-MODIS,Medium,7
+2023,10,Penukal Abab Lematang Ilir,NASA-NOAA20,High,4
+2023,10,Penukal Abab Lematang Ilir,NASA-NOAA20,Low,9
+2023,10,Penukal Abab Lematang Ilir,NASA-NOAA20,Medium,85
+2023,11,Banyuasin,NASA-MODIS,High,4
+2023,11,Banyuasin,NASA-MODIS,Low,3
+2023,11,Banyuasin,NASA-MODIS,Medium,22
+2023,11,Banyuasin,NASA-NOAA20,Low,13
+2023,11,Banyuasin,NASA-NOAA20,Medium,110
+2023,11,Empat Lawang,NASA-NOAA20,Medium,4
+2023,11,Kota Lubuklinggau,NASA-NOAA20,Medium,1
+2023,11,Kota Palembang,NASA-MODIS,Medium,1
+2023,11,Kota Palembang,NASA-NOAA20,Low,1
+2023,11,Kota Palembang,NASA-NOAA20,Medium,5
+2023,11,Kota Prabumulih,NASA-NOAA20,Medium,4
+2023,11,Lahat,NASA-MODIS,Medium,1
+2023,11,Lahat,NASA-NOAA20,Low,1
+2023,11,Lahat,NASA-NOAA20,Medium,12
+2023,11,Muara Enim,NASA-NOAA20,Medium,34
+2023,11,Musi Banyuasin,NASA-MODIS,High,2
+2023,11,Musi Banyuasin,NASA-MODIS,Low,1
+2023,11,Musi Banyuasin,NASA-MODIS,Medium,11
+2023,11,Musi Banyuasin,NASA-NOAA20,Low,1
+2023,11,Musi Banyuasin,NASA-NOAA20,Medium,65
+2023,11,Musi Rawas,NASA-MODIS,High,1
+2023,11,Musi Rawas,NASA-MODIS,Medium,4
+2023,11,Musi Rawas,NASA-NOAA20,Medium,21
+2023,11,Musi Rawas Utara,NASA-MODIS,Medium,6
+2023,11,Musi Rawas Utara,NASA-NOAA20,Medium,47
+2023,11,Ogan Ilir,NASA-MODIS,High,2
+2023,11,Ogan Ilir,NASA-MODIS,Low,1
+2023,11,Ogan Ilir,NASA-MODIS,Medium,10
+2023,11,Ogan Ilir,NASA-NOAA20,High,2
+2023,11,Ogan Ilir,NASA-NOAA20,Low,3
+2023,11,Ogan Ilir,NASA-NOAA20,Medium,23
+2023,11,Ogan Komering Ilir,NASA-MODIS,High,77
+2023,11,Ogan Komering Ilir,NASA-MODIS,Low,39
+2023,11,Ogan Komering Ilir,NASA-MODIS,Medium,185
+2023,11,Ogan Komering Ilir,NASA-NOAA20,High,13
+2023,11,Ogan Komering Ilir,NASA-NOAA20,Low,90
+2023,11,Ogan Komering Ilir,NASA-NOAA20,Medium,1314
+2023,11,Ogan Komering Ulu,NASA-MODIS,High,4
+2023,11,Ogan Komering Ulu,NASA-MODIS,Medium,3
+2023,11,Ogan Komering Ulu,NASA-NOAA20,High,1
+2023,11,Ogan Komering Ulu,NASA-NOAA20,Medium,19
+2023,11,Ogan Komering Ulu Selatan,NASA-MODIS,High,4
+2023,11,Ogan Komering Ulu Selatan,NASA-MODIS,Medium,4
+2023,11,Ogan Komering Ulu Selatan,NASA-NOAA20,Low,4
+2023,11,Ogan Komering Ulu Selatan,NASA-NOAA20,Medium,36
+2023,11,Ogan Komering Ulu Timur,NASA-MODIS,Medium,5
+2023,11,Ogan Komering Ulu Timur,NASA-NOAA20,Low,3
+2023,11,Ogan Komering Ulu Timur,NASA-NOAA20,Medium,30
+2023,11,Penukal Abab Lematang Ilir,NASA-NOAA20,Medium,5
+2023,12,Banyuasin,NASA-MODIS,High,1
+2023,12,Banyuasin,NASA-NOAA20,Medium,6
+2023,12,Empat Lawang,NASA-MODIS,Medium,1
+2023,12,Empat Lawang,NASA-NOAA20,Medium,4
+2023,12,Kota Lubuklinggau,NASA-NOAA20,Medium,1
+2023,12,Kota Palembang,NASA-NOAA20,Medium,1
+2023,12,Kota Prabumulih,NASA-NOAA20,Medium,4
+2023,12,Lahat,NASA-MODIS,Low,1
+2023,12,Lahat,NASA-NOAA20,Medium,12
+2023,12,Muara Enim,NASA-MODIS,Medium,7
+2023,12,Muara Enim,NASA-NOAA20,Medium,31
+2023,12,Musi Banyuasin,NASA-MODIS,Low,1
+2023,12,Musi Banyuasin,NASA-MODIS,Medium,8
+2023,12,Musi Banyuasin,NASA-NOAA20,Medium,19
+2023,12,Musi Rawas,NASA-NOAA20,Low,1
+2023,12,Musi Rawas,NASA-NOAA20,Medium,12
+2023,12,Musi Rawas Utara,NASA-MODIS,Medium,2
+2023,12,Musi Rawas Utara,NASA-NOAA20,High,1
+2023,12,Musi Rawas Utara,NASA-NOAA20,Medium,6
+2023,12,Ogan Ilir,NASA-MODIS,Medium,2
+2023,12,Ogan Ilir,NASA-NOAA20,Medium,4
+2023,12,Ogan Komering Ilir,NASA-MODIS,Low,4
+2023,12,Ogan Komering Ilir,NASA-MODIS,Medium,10
+2023,12,Ogan Komering Ilir,NASA-NOAA20,Medium,15
+2023,12,Ogan Komering Ulu,NASA-NOAA20,Medium,2
+2023,12,Ogan Komering Ulu Selatan,NASA-MODIS,Medium,1
+2023,12,Ogan Komering Ulu Selatan,NASA-NOAA20,High,1
+2023,12,Ogan Komering Ulu Selatan,NASA-NOAA20,Medium,12
+2023,12,Ogan Komering Ulu Timur,NASA-NOAA20,Medium,6
+2023,12,Penukal Abab Lematang Ilir,NASA-MODIS,Medium,4
+2023,12,Penukal Abab Lematang Ilir,NASA-NOAA20,Medium,8
+2024,1,Banyuasin,NASA-MODIS,High,1
+2024,1,Banyuasin,NASA-NOAA20,Medium,9
+2024,1,Empat Lawang,NASA-NOAA20,Medium,1
+2024,1,Kota Prabumulih,NASA-NOAA20,Medium,1
+2024,1,Lahat,NASA-NOAA20,Medium,1
+2024,1,Muara Enim,NASA-MODIS,Medium,2
+2024,1,Muara Enim,NASA-NOAA20,Low,1
+2024,1,Muara Enim,NASA-NOAA20,Medium,16
+2024,1,Musi Banyuasin,NASA-MODIS,Low,1
+2024,1,Musi Banyuasin,NASA-NOAA20,Medium,17
+2024,1,Musi Rawas,NASA-NOAA20,Medium,7
+2024,1,Musi Rawas Utara,NASA-NOAA20,Medium,1
+2024,1,Ogan Ilir,NASA-MODIS,Medium,1
+2024,1,Ogan Komering Ilir,NASA-MODIS,Low,2
+2024,1,Ogan Komering Ilir,NASA-NOAA20,Medium,3
+2024,1,Ogan Komering Ulu,NASA-NOAA20,Medium,1
+2024,1,Ogan Komering Ulu Selatan,NASA-MODIS,Medium,1
+2024,1,Ogan Komering Ulu Selatan,NASA-NOAA20,Medium,1
+2024,1,Ogan Komering Ulu Timur,NASA-NOAA20,Medium,1
+2024,1,Penukal Abab Lematang Ilir,NASA-MODIS,Medium,2
+2024,1,Penukal Abab Lematang Ilir,NASA-NOAA20,Medium,4
+2024,2,Banyuasin,NASA-NOAA20,Medium,1
+2024,2,Kota Prabumulih,NASA-NOAA20,Medium,3
+2024,2,Lahat,NASA-NOAA20,Medium,1
+2024,2,Muara Enim,NASA-NOAA20,Medium,7
+2024,2,Musi Banyuasin,NASA-NOAA20,Medium,14
+2024,2,Musi Rawas,NASA-NOAA20,Medium,5
+2024,2,Ogan Ilir,NASA-NOAA20,Low,1
+2024,2,Ogan Komering Ilir,NASA-MODIS,Low,1
+2024,2,Ogan Komering Ilir,NASA-MODIS,Medium,2
+2024,2,Ogan Komering Ilir,NASA-NOAA20,Medium,4
+2024,2,Ogan Komering Ulu,NASA-MODIS,Medium,1
+2024,2,Ogan Komering Ulu,NASA-NOAA20,Low,1
+2024,2,Ogan Komering Ulu,NASA-NOAA20,Medium,3
+2024,2,Ogan Komering Ulu Timur,NASA-NOAA20,Medium,1
+2024,2,Penukal Abab Lematang Ilir,NASA-NOAA20,Medium,1
+2024,3,Banyuasin,NASA-MODIS,Medium,1
+2024,3,Banyuasin,NASA-NOAA20,Medium,1
+2024,3,Empat Lawang,NASA-NOAA20,Medium,3
+2024,3,Kota Prabumulih,NASA-MODIS,Medium,2
+2024,3,Lahat,NASA-MODIS,Medium,1
+2024,3,Lahat,NASA-NOAA20,Medium,3
+2024,3,Muara Enim,NASA-MODIS,Medium,1
+2024,3,Muara Enim,NASA-NOAA20,Medium,18
+2024,3,Musi Banyuasin,NASA-MODIS,Low,1
+2024,3,Musi Banyuasin,NASA-MODIS,Medium,5
+2024,3,Musi Banyuasin,NASA-NOAA20,Low,1
+2024,3,Musi Banyuasin,NASA-NOAA20,Medium,13
+2024,3,Musi Rawas,NASA-MODIS,Medium,2
+2024,3,Musi Rawas,NASA-NOAA20,Medium,3
+2024,3,Musi Rawas Utara,NASA-MODIS,High,1
+2024,3,Musi Rawas Utara,NASA-MODIS,Medium,6
+2024,3,Musi Rawas Utara,NASA-NOAA20,Medium,7
+2024,3,Ogan Ilir,NASA-NOAA20,Medium,1
+2024,3,Ogan Komering Ilir,NASA-MODIS,Low,1
+2024,3,Ogan Komering Ilir,NASA-MODIS,Medium,6
+2024,3,Ogan Komering Ilir,NASA-NOAA20,Medium,1
+2024,3,Ogan Komering Ulu,NASA-NOAA20,Low,1
+2024,3,Ogan Komering Ulu,NASA-NOAA20,Medium,2
+2024,3,Ogan Komering Ulu Selatan,NASA-MODIS,Medium,1
+2024,3,Ogan Komering Ulu Selatan,NASA-NOAA20,Medium,1
+2024,3,Penukal Abab Lematang Ilir,NASA-NOAA20,Medium,3
+2024,4,Banyuasin,NASA-NOAA20,Medium,4
+2024,4,Empat Lawang,NASA-NOAA20,Medium,1
+2024,4,Kota Lubuklinggau,NASA-MODIS,Low,2
+2024,4,Kota Lubuklinggau,NASA-MODIS,Medium,1
+2024,4,Kota Pagar Alam,NASA-MODIS,Medium,1
+2024,4,Kota Palembang,NASA-NOAA20,Medium,1
+2024,4,Lahat,NASA-NOAA20,Medium,5
+2024,4,Muara Enim,NASA-MODIS,Medium,2
+2024,4,Muara Enim,NASA-NOAA20,Medium,15
+2024,4,Musi Banyuasin,NASA-MODIS,Low,2
+2024,4,Musi Banyuasin,NASA-MODIS,Medium,2
+2024,4,Musi Banyuasin,NASA-NOAA20,Low,2
+2024,4,Musi Banyuasin,NASA-NOAA20,Medium,17
+2024,4,Musi Rawas,NASA-MODIS,Medium,2
+2024,4,Musi Rawas,NASA-NOAA20,Medium,9
+2024,4,Musi Rawas Utara,NASA-NOAA20,Medium,6
+2024,4,Ogan Ilir,NASA-MODIS,Medium,1
+2024,4,Ogan Komering Ilir,NASA-MODIS,Low,1
+2024,4,Ogan Komering Ilir,NASA-MODIS,Medium,2
+2024,4,Ogan Komering Ilir,NASA-NOAA20,Medium,4
+2024,4,Ogan Komering Ulu,NASA-NOAA20,Medium,2
+2024,4,Ogan Komering Ulu Selatan,NASA-MODIS,Medium,1
+2024,4,Ogan Komering Ulu Selatan,NASA-NOAA20,Medium,3
+2024,4,Ogan Komering Ulu Timur,NASA-NOAA20,Medium,1
+2024,4,Penukal Abab Lematang Ilir,NASA-MODIS,Medium,1
+2024,4,Penukal Abab Lematang Ilir,NASA-NOAA20,Medium,6
+2024,5,Banyuasin,NASA-NOAA20,Medium,5
+2024,5,Empat Lawang,NASA-NOAA20,Medium,2
+2024,5,Kota Pagar Alam,NASA-MODIS,Medium,1
+2024,5,Kota Prabumulih,NASA-NOAA20,Medium,4
+2024,5,Lahat,NASA-MODIS,Medium,2
+2024,5,Lahat,NASA-NOAA20,Medium,8
+2024,5,Muara Enim,NASA-MODIS,Medium,1
+2024,5,Muara Enim,NASA-NOAA20,Medium,17
+2024,5,Musi Banyuasin,NASA-MODIS,High,3
+2024,5,Musi Banyuasin,NASA-MODIS,Medium,7
+2024,5,Musi Banyuasin,NASA-NOAA20,Medium,51
+2024,5,Musi Rawas,NASA-MODIS,Medium,1
+2024,5,Musi Rawas,NASA-NOAA20,Medium,8
+2024,5,Musi Rawas Utara,NASA-MODIS,High,2
+2024,5,Musi Rawas Utara,NASA-MODIS,Medium,2
+2024,5,Musi Rawas Utara,NASA-NOAA20,Medium,8
+2024,5,Ogan Ilir,NASA-MODIS,Medium,2
+2024,5,Ogan Ilir,NASA-NOAA20,Medium,4
+2024,5,Ogan Komering Ilir,NASA-MODIS,Low,1
+2024,5,Ogan Komering Ilir,NASA-MODIS,Medium,1
+2024,5,Ogan Komering Ilir,NASA-NOAA20,Medium,6
+2024,5,Ogan Komering Ulu,NASA-MODIS,Medium,4
+2024,5,Ogan Komering Ulu,NASA-NOAA20,Medium,5
+2024,5,Ogan Komering Ulu Selatan,NASA-NOAA20,Medium,3
+2024,5,Penukal Abab Lematang Ilir,NASA-MODIS,High,2
+2024,5,Penukal Abab Lematang Ilir,NASA-MODIS,Medium,3
+2024,5,Penukal Abab Lematang Ilir,NASA-NOAA20,Medium,9
+2024,6,Banyuasin,NASA-MODIS,Medium,3
+2024,6,Banyuasin,NASA-NOAA20,Medium,6
+2024,6,Kota Palembang,NASA-NOAA20,Medium,1
+2024,6,Kota Prabumulih,NASA-NOAA20,Medium,2
+2024,6,Lahat,NASA-NOAA20,Medium,3
+2024,6,Muara Enim,NASA-MODIS,Medium,1
+2024,6,Muara Enim,NASA-NOAA20,Low,1
+2024,6,Muara Enim,NASA-NOAA20,Medium,33
+2024,6,Musi Banyuasin,NASA-MODIS,High,2
+2024,6,Musi Banyuasin,NASA-MODIS,Medium,10
+2024,6,Musi Banyuasin,NASA-NOAA20,Medium,46
+2024,6,Musi Rawas,NASA-MODIS,High,2
+2024,6,Musi Rawas,NASA-MODIS,Medium,1
+2024,6,Musi Rawas,NASA-NOAA20,Medium,15
+2024,6,Musi Rawas Utara,NASA-NOAA20,Medium,16
+2024,6,Ogan Ilir,NASA-MODIS,Medium,1
+2024,6,Ogan Komering Ilir,NASA-MODIS,Medium,4
+2024,6,Ogan Komering Ilir,NASA-NOAA20,Medium,6
+2024,6,Ogan Komering Ulu,NASA-NOAA20,Medium,3
+2024,6,Ogan Komering Ulu Selatan,NASA-NOAA20,Medium,1
+2024,6,Ogan Komering Ulu Timur,NASA-MODIS,Low,1
+2024,6,Ogan Komering Ulu Timur,NASA-NOAA20,Medium,2
+2024,6,Penukal Abab Lematang Ilir,NASA-MODIS,Medium,5
+2024,6,Penukal Abab Lematang Ilir,NASA-NOAA20,Medium,11
+2024,7,Banyuasin,NASA-MODIS,Low,1
+2024,7,Banyuasin,NASA-MODIS,Medium,7
+2024,7,Banyuasin,NASA-NOAA20,High,2
+2024,7,Banyuasin,NASA-NOAA20,Low,2
+2024,7,Banyuasin,NASA-NOAA20,Medium,39
+2024,7,Empat Lawang,NASA-MODIS,Medium,3
+2024,7,Empat Lawang,NASA-NOAA20,Medium,7
+2024,7,Kota Lubuklinggau,NASA-NOAA20,Medium,2
+2024,7,Kota Palembang,NASA-NOAA20,Medium,7
+2024,7,Kota Prabumulih,NASA-NOAA20,Medium,2
+2024,7,Lahat,NASA-MODIS,Medium,2
+2024,7,Lahat,NASA-NOAA20,Low,3
+2024,7,Lahat,NASA-NOAA20,Medium,36
+2024,7,Muara Enim,NASA-MODIS,High,1
+2024,7,Muara Enim,NASA-MODIS,Medium,7
+2024,7,Muara Enim,NASA-NOAA20,Low,4
+2024,7,Muara Enim,NASA-NOAA20,Medium,101
+2024,7,Musi Banyuasin,NASA-MODIS,High,18
+2024,7,Musi Banyuasin,NASA-MODIS,Low,3
+2024,7,Musi Banyuasin,NASA-MODIS,Medium,68
+2024,7,Musi Banyuasin,NASA-NOAA20,High,4
+2024,7,Musi Banyuasin,NASA-NOAA20,Low,4
+2024,7,Musi Banyuasin,NASA-NOAA20,Medium,216
+2024,7,Musi Rawas,NASA-MODIS,High,8
+2024,7,Musi Rawas,NASA-MODIS,Medium,17
+2024,7,Musi Rawas,NASA-NOAA20,High,1
+2024,7,Musi Rawas,NASA-NOAA20,Low,3
+2024,7,Musi Rawas,NASA-NOAA20,Medium,93
+2024,7,Musi Rawas Utara,NASA-MODIS,High,7
+2024,7,Musi Rawas Utara,NASA-MODIS,Low,3
+2024,7,Musi Rawas Utara,NASA-MODIS,Medium,26
+2024,7,Musi Rawas Utara,NASA-NOAA20,High,1
+2024,7,Musi Rawas Utara,NASA-NOAA20,Low,1
+2024,7,Musi Rawas Utara,NASA-NOAA20,Medium,89
+2024,7,Ogan Ilir,NASA-MODIS,High,1
+2024,7,Ogan Ilir,NASA-MODIS,Medium,6
+2024,7,Ogan Ilir,NASA-NOAA20,Low,1
+2024,7,Ogan Ilir,NASA-NOAA20,Medium,14
+2024,7,Ogan Komering Ilir,NASA-MODIS,High,1
+2024,7,Ogan Komering Ilir,NASA-MODIS,Low,1
+2024,7,Ogan Komering Ilir,NASA-MODIS,Medium,15
+2024,7,Ogan Komering Ilir,NASA-NOAA20,High,1
+2024,7,Ogan Komering Ilir,NASA-NOAA20,Medium,8
+2024,7,Ogan Komering Ulu,NASA-MODIS,Medium,6
+2024,7,Ogan Komering Ulu,NASA-NOAA20,Medium,28
+2024,7,Ogan Komering Ulu Selatan,NASA-NOAA20,Medium,12
+2024,7,Ogan Komering Ulu Timur,NASA-MODIS,High,3
+2024,7,Ogan Komering Ulu Timur,NASA-MODIS,Medium,8
+2024,7,Ogan Komering Ulu Timur,NASA-NOAA20,Medium,21
+2024,7,Penukal Abab Lematang Ilir,NASA-MODIS,High,8
+2024,7,Penukal Abab Lematang Ilir,NASA-MODIS,Medium,14
+2024,7,Penukal Abab Lematang Ilir,NASA-NOAA20,High,2
+2024,7,Penukal Abab Lematang Ilir,NASA-NOAA20,Low,2
+2024,7,Penukal Abab Lematang Ilir,NASA-NOAA20,Medium,31
+2024,8,Banyuasin,NASA-MODIS,High,7
+2024,8,Banyuasin,NASA-MODIS,Low,3
+2024,8,Banyuasin,NASA-MODIS,Medium,17
+2024,8,Banyuasin,NASA-NOAA20,High,2
+2024,8,Banyuasin,NASA-NOAA20,Low,4
+2024,8,Banyuasin,NASA-NOAA20,Medium,138
+2024,8,Empat Lawang,NASA-MODIS,High,1
+2024,8,Empat Lawang,NASA-MODIS,Medium,1
+2024,8,Empat Lawang,NASA-NOAA20,Medium,19
+2024,8,Kota Lubuklinggau,NASA-NOAA20,Medium,2
+2024,8,Kota Pagar Alam,NASA-NOAA20,Medium,2
+2024,8,Kota Prabumulih,NASA-NOAA20,Medium,2
+2024,8,Lahat,NASA-MODIS,High,1
+2024,8,Lahat,NASA-MODIS,Medium,3
+2024,8,Lahat,NASA-NOAA20,Medium,71
+2024,8,Muara Enim,NASA-MODIS,High,1
+2024,8,Muara Enim,NASA-MODIS,Low,2
+2024,8,Muara Enim,NASA-MODIS,Medium,12
+2024,8,Muara Enim,NASA-NOAA20,Low,4
+2024,8,Muara Enim,NASA-NOAA20,Medium,185
+2024,8,Musi Banyuasin,NASA-MODIS,High,13
+2024,8,Musi Banyuasin,NASA-MODIS,Low,8
+2024,8,Musi Banyuasin,NASA-MODIS,Medium,72
+2024,8,Musi Banyuasin,NASA-NOAA20,High,7
+2024,8,Musi Banyuasin,NASA-NOAA20,Low,20
+2024,8,Musi Banyuasin,NASA-NOAA20,Medium,427
+2024,8,Musi Rawas,NASA-MODIS,High,8
+2024,8,Musi Rawas,NASA-MODIS,Low,1
+2024,8,Musi Rawas,NASA-MODIS,Medium,26
+2024,8,Musi Rawas,NASA-NOAA20,High,5
+2024,8,Musi Rawas,NASA-NOAA20,Low,4
+2024,8,Musi Rawas,NASA-NOAA20,Medium,159
+2024,8,Musi Rawas Utara,NASA-MODIS,High,7
+2024,8,Musi Rawas Utara,NASA-MODIS,Medium,26
+2024,8,Musi Rawas Utara,NASA-NOAA20,High,1
+2024,8,Musi Rawas Utara,NASA-NOAA20,Low,2
+2024,8,Musi Rawas Utara,NASA-NOAA20,Medium,153
+2024,8,Ogan Ilir,NASA-MODIS,Medium,6
+2024,8,Ogan Ilir,NASA-NOAA20,High,1
+2024,8,Ogan Ilir,NASA-NOAA20,Medium,28
+2024,8,Ogan Komering Ilir,NASA-MODIS,High,4
+2024,8,Ogan Komering Ilir,NASA-MODIS,Low,4
+2024,8,Ogan Komering Ilir,NASA-MODIS,Medium,21
+2024,8,Ogan Komering Ilir,NASA-NOAA20,High,4
+2024,8,Ogan Komering Ilir,NASA-NOAA20,Medium,99
+2024,8,Ogan Komering Ulu,NASA-MODIS,Medium,1
+2024,8,Ogan Komering Ulu,NASA-NOAA20,Medium,20
+2024,8,Ogan Komering Ulu Selatan,NASA-MODIS,Low,1
+2024,8,Ogan Komering Ulu Selatan,NASA-MODIS,Medium,2
+2024,8,Ogan Komering Ulu Selatan,NASA-NOAA20,High,3
+2024,8,Ogan Komering Ulu Selatan,NASA-NOAA20,Medium,14
+2024,8,Ogan Komering Ulu Timur,NASA-MODIS,Low,1
+2024,8,Ogan Komering Ulu Timur,NASA-MODIS,Medium,8
+2024,8,Ogan Komering Ulu Timur,NASA-NOAA20,Medium,20
+2024,8,Penukal Abab Lematang Ilir,NASA-MODIS,Low,1
+2024,8,Penukal Abab Lematang Ilir,NASA-MODIS,Medium,3
+2024,8,Penukal Abab Lematang Ilir,NASA-NOAA20,Low,1
+2024,8,Penukal Abab Lematang Ilir,NASA-NOAA20,Medium,19
+2024,9,Banyuasin,NASA-MODIS,High,14
+2024,9,Banyuasin,NASA-MODIS,Low,3
+2024,9,Banyuasin,NASA-MODIS,Medium,23
+2024,9,Banyuasin,NASA-NOAA20,High,3
+2024,9,Banyuasin,NASA-NOAA20,Low,5
+2024,9,Banyuasin,NASA-NOAA20,Medium,192
+2024,9,Empat Lawang,NASA-MODIS,High,1
+2024,9,Empat Lawang,NASA-MODIS,Medium,6
+2024,9,Empat Lawang,NASA-NOAA20,Low,3
+2024,9,Empat Lawang,NASA-NOAA20,Medium,12
+2024,9,Kota Lubuklinggau,NASA-NOAA20,Medium,5
+2024,9,Kota Pagar Alam,NASA-NOAA20,Medium,2
+2024,9,Kota Palembang,NASA-MODIS,Medium,1
+2024,9,Kota Palembang,NASA-NOAA20,Medium,4
+2024,9,Kota Prabumulih,NASA-MODIS,High,2
+2024,9,Kota Prabumulih,NASA-MODIS,Medium,1
+2024,9,Kota Prabumulih,NASA-NOAA20,Low,1
+2024,9,Kota Prabumulih,NASA-NOAA20,Medium,2
+2024,9,Lahat,NASA-MODIS,Medium,8
+2024,9,Lahat,NASA-NOAA20,High,1
+2024,9,Lahat,NASA-NOAA20,Low,1
+2024,9,Lahat,NASA-NOAA20,Medium,82
+2024,9,Muara Enim,NASA-MODIS,High,5
+2024,9,Muara Enim,NASA-MODIS,Low,1
+2024,9,Muara Enim,NASA-MODIS,Medium,46
+2024,9,Muara Enim,NASA-NOAA20,High,2
+2024,9,Muara Enim,NASA-NOAA20,Low,7
+2024,9,Muara Enim,NASA-NOAA20,Medium,253
+2024,9,Musi Banyuasin,NASA-MODIS,High,12
+2024,9,Musi Banyuasin,NASA-MODIS,Low,3
+2024,9,Musi Banyuasin,NASA-MODIS,Medium,62
+2024,9,Musi Banyuasin,NASA-NOAA20,High,11
+2024,9,Musi Banyuasin,NASA-NOAA20,Low,2
+2024,9,Musi Banyuasin,NASA-NOAA20,Medium,287
+2024,9,Musi Rawas,NASA-MODIS,High,9
+2024,9,Musi Rawas,NASA-MODIS,Low,1
+2024,9,Musi Rawas,NASA-MODIS,Medium,18
+2024,9,Musi Rawas,NASA-NOAA20,High,4
+2024,9,Musi Rawas,NASA-NOAA20,Low,2
+2024,9,Musi Rawas,NASA-NOAA20,Medium,134
+2024,9,Musi Rawas Utara,NASA-MODIS,High,2
+2024,9,Musi Rawas Utara,NASA-MODIS,Low,3
+2024,9,Musi Rawas Utara,NASA-MODIS,Medium,19
+2024,9,Musi Rawas Utara,NASA-NOAA20,High,8
+2024,9,Musi Rawas Utara,NASA-NOAA20,Low,9
+2024,9,Musi Rawas Utara,NASA-NOAA20,Medium,135
+2024,9,Ogan Ilir,NASA-MODIS,High,2
+2024,9,Ogan Ilir,NASA-MODIS,Medium,6
+2024,9,Ogan Ilir,NASA-NOAA20,Medium,44
+2024,9,Ogan Komering Ilir,NASA-MODIS,High,3
+2024,9,Ogan Komering Ilir,NASA-MODIS,Low,4
+2024,9,Ogan Komering Ilir,NASA-MODIS,Medium,22
+2024,9,Ogan Komering Ilir,NASA-NOAA20,Low,1
+2024,9,Ogan Komering Ilir,NASA-NOAA20,Medium,77
+2024,9,Ogan Komering Ulu,NASA-MODIS,High,2
+2024,9,Ogan Komering Ulu,NASA-MODIS,Medium,21
+2024,9,Ogan Komering Ulu,NASA-NOAA20,High,1
+2024,9,Ogan Komering Ulu,NASA-NOAA20,Low,3
+2024,9,Ogan Komering Ulu,NASA-NOAA20,Medium,44
+2024,9,Ogan Komering Ulu Selatan,NASA-MODIS,High,2
+2024,9,Ogan Komering Ulu Selatan,NASA-MODIS,Low,1
+2024,9,Ogan Komering Ulu Selatan,NASA-MODIS,Medium,6
+2024,9,Ogan Komering Ulu Selatan,NASA-NOAA20,High,1
+2024,9,Ogan Komering Ulu Selatan,NASA-NOAA20,Medium,36
+2024,9,Ogan Komering Ulu Timur,NASA-MODIS,High,2
+2024,9,Ogan Komering Ulu Timur,NASA-MODIS,Low,1
+2024,9,Ogan Komering Ulu Timur,NASA-MODIS,Medium,13
+2024,9,Ogan Komering Ulu Timur,NASA-NOAA20,High,1
+2024,9,Ogan Komering Ulu Timur,NASA-NOAA20,Medium,36
+2024,9,Penukal Abab Lematang Ilir,NASA-MODIS,High,4
+2024,9,Penukal Abab Lematang Ilir,NASA-MODIS,Medium,3
+2024,9,Penukal Abab Lematang Ilir,NASA-NOAA20,High,1
+2024,9,Penukal Abab Lematang Ilir,NASA-NOAA20,Low,1
+2024,9,Penukal Abab Lematang Ilir,NASA-NOAA20,Medium,21
+2024,10,Banyuasin,NASA-MODIS,High,4
+2024,10,Banyuasin,NASA-MODIS,Medium,14
+2024,10,Banyuasin,NASA-NOAA20,High,1
+2024,10,Banyuasin,NASA-NOAA20,Low,9
+2024,10,Banyuasin,NASA-NOAA20,Medium,60
+2024,10,Empat Lawang,NASA-MODIS,Medium,5
+2024,10,Empat Lawang,NASA-NOAA20,High,2
+2024,10,Empat Lawang,NASA-NOAA20,Low,3
+2024,10,Empat Lawang,NASA-NOAA20,Medium,44
+2024,10,Kota Lubuklinggau,NASA-MODIS,Medium,1
+2024,10,Kota Lubuklinggau,NASA-NOAA20,Medium,3
+2024,10,Kota Pagar Alam,NASA-NOAA20,Medium,1
+2024,10,Kota Palembang,NASA-NOAA20,Medium,2
+2024,10,Kota Prabumulih,NASA-MODIS,Medium,2
+2024,10,Kota Prabumulih,NASA-NOAA20,Medium,3
+2024,10,Lahat,NASA-MODIS,Low,2
+2024,10,Lahat,NASA-MODIS,Medium,7
+2024,10,Lahat,NASA-NOAA20,Low,5
+2024,10,Lahat,NASA-NOAA20,Medium,33
+2024,10,Muara Enim,NASA-MODIS,High,5
+2024,10,Muara Enim,NASA-MODIS,Low,1
+2024,10,Muara Enim,NASA-MODIS,Medium,19
+2024,10,Muara Enim,NASA-NOAA20,High,2
+2024,10,Muara Enim,NASA-NOAA20,Low,10
+2024,10,Muara Enim,NASA-NOAA20,Medium,136
+2024,10,Musi Banyuasin,NASA-MODIS,High,4
+2024,10,Musi Banyuasin,NASA-MODIS,Low,1
+2024,10,Musi Banyuasin,NASA-MODIS,Medium,45
+2024,10,Musi Banyuasin,NASA-NOAA20,High,5
+2024,10,Musi Banyuasin,NASA-NOAA20,Low,5
+2024,10,Musi Banyuasin,NASA-NOAA20,Medium,102
+2024,10,Musi Rawas,NASA-MODIS,High,5
+2024,10,Musi Rawas,NASA-MODIS,Low,1
+2024,10,Musi Rawas,NASA-MODIS,Medium,28
+2024,10,Musi Rawas,NASA-NOAA20,High,1
+2024,10,Musi Rawas,NASA-NOAA20,Low,5
+2024,10,Musi Rawas,NASA-NOAA20,Medium,114
+2024,10,Musi Rawas Utara,NASA-MODIS,High,7
+2024,10,Musi Rawas Utara,NASA-MODIS,Medium,18
+2024,10,Musi Rawas Utara,NASA-NOAA20,High,3
+2024,10,Musi Rawas Utara,NASA-NOAA20,Low,14
+2024,10,Musi Rawas Utara,NASA-NOAA20,Medium,118
+2024,10,Ogan Ilir,NASA-MODIS,High,1
+2024,10,Ogan Ilir,NASA-MODIS,Medium,1
+2024,10,Ogan Ilir,NASA-NOAA20,High,2
+2024,10,Ogan Ilir,NASA-NOAA20,Low,2
+2024,10,Ogan Ilir,NASA-NOAA20,Medium,13
+2024,10,Ogan Komering Ilir,NASA-MODIS,High,10
+2024,10,Ogan Komering Ilir,NASA-MODIS,Low,8
+2024,10,Ogan Komering Ilir,NASA-MODIS,Medium,53
+2024,10,Ogan Komering Ilir,NASA-NOAA20,High,3
+2024,10,Ogan Komering Ilir,NASA-NOAA20,Low,19
+2024,10,Ogan Komering Ilir,NASA-NOAA20,Medium,203
+2024,10,Ogan Komering Ulu,NASA-MODIS,High,2
+2024,10,Ogan Komering Ulu,NASA-MODIS,Medium,18
+2024,10,Ogan Komering Ulu,NASA-NOAA20,High,2
+2024,10,Ogan Komering Ulu,NASA-NOAA20,Low,10
+2024,10,Ogan Komering Ulu,NASA-NOAA20,Medium,74
+2024,10,Ogan Komering Ulu Selatan,NASA-MODIS,High,7
+2024,10,Ogan Komering Ulu Selatan,NASA-MODIS,Medium,16
+2024,10,Ogan Komering Ulu Selatan,NASA-NOAA20,High,5
+2024,10,Ogan Komering Ulu Selatan,NASA-NOAA20,Low,15
+2024,10,Ogan Komering Ulu Selatan,NASA-NOAA20,Medium,77
+2024,10,Ogan Komering Ulu Timur,NASA-MODIS,High,2
+2024,10,Ogan Komering Ulu Timur,NASA-MODIS,Low,1
+2024,10,Ogan Komering Ulu Timur,NASA-MODIS,Medium,6
+2024,10,Ogan Komering Ulu Timur,NASA-NOAA20,Low,11
+2024,10,Ogan Komering Ulu Timur,NASA-NOAA20,Medium,21
+2024,10,Penukal Abab Lematang Ilir,NASA-MODIS,High,7
+2024,10,Penukal Abab Lematang Ilir,NASA-MODIS,Medium,9
+2024,10,Penukal Abab Lematang Ilir,NASA-NOAA20,Low,3
+2024,10,Penukal Abab Lematang Ilir,NASA-NOAA20,Medium,35
+2024,11,Banyuasin,NASA-MODIS,Medium,1
+2024,11,Banyuasin,NASA-NOAA20,Medium,9
+2024,11,Empat Lawang,NASA-NOAA20,Medium,1
+2024,11,Lahat,NASA-MODIS,Medium,3
+2024,11,Lahat,NASA-NOAA20,Medium,8
+2024,11,Muara Enim,NASA-MODIS,Medium,1
+2024,11,Muara Enim,NASA-NOAA20,Medium,39
+2024,11,Musi Banyuasin,NASA-MODIS,Medium,2
+2024,11,Musi Banyuasin,NASA-NOAA20,Low,2
+2024,11,Musi Banyuasin,NASA-NOAA20,Medium,32
+2024,11,Musi Rawas,NASA-MODIS,Medium,3
+2024,11,Musi Rawas,NASA-NOAA20,Medium,14
+2024,11,Musi Rawas Utara,NASA-MODIS,Medium,3
+2024,11,Musi Rawas Utara,NASA-NOAA20,Medium,12
+2024,11,Ogan Ilir,NASA-MODIS,Medium,1
+2024,11,Ogan Ilir,NASA-NOAA20,Medium,2
+2024,11,Ogan Komering Ilir,NASA-MODIS,High,6
+2024,11,Ogan Komering Ilir,NASA-MODIS,Low,1
+2024,11,Ogan Komering Ilir,NASA-MODIS,Medium,6
+2024,11,Ogan Komering Ilir,NASA-NOAA20,Medium,32
+2024,11,Ogan Komering Ulu,NASA-NOAA20,Medium,7
+2024,11,Ogan Komering Ulu Selatan,NASA-NOAA20,Medium,2
+2024,11,Ogan Komering Ulu Timur,NASA-NOAA20,Medium,2
+2024,11,Penukal Abab Lematang Ilir,NASA-MODIS,Medium,1
+2024,11,Penukal Abab Lematang Ilir,NASA-NOAA20,Medium,2
+2024,12,Banyuasin,NASA-NOAA20,Medium,5
+2024,12,Lahat,NASA-NOAA20,Medium,3
+2024,12,Muara Enim,NASA-NOAA20,Medium,17
+2024,12,Musi Banyuasin,NASA-MODIS,Low,1
+2024,12,Musi Banyuasin,NASA-MODIS,Medium,9
+2024,12,Musi Banyuasin,NASA-NOAA20,Medium,26
+2024,12,Musi Rawas,NASA-NOAA20,Medium,4
+2024,12,Musi Rawas Utara,NASA-MODIS,Medium,5
+2024,12,Musi Rawas Utara,NASA-NOAA20,Medium,11
+2024,12,Ogan Ilir,NASA-NOAA20,Medium,1
+2024,12,Ogan Komering Ilir,NASA-MODIS,High,1
+2024,12,Ogan Komering Ilir,NASA-MODIS,Medium,3
+2024,12,Ogan Komering Ilir,NASA-NOAA20,Medium,12
+2024,12,Ogan Komering Ulu Selatan,NASA-MODIS,Medium,2
+2024,12,Ogan Komering Ulu Selatan,NASA-NOAA20,Medium,1
+2024,12,Penukal Abab Lematang Ilir,NASA-NOAA20,Medium,3
+2025,1,Banyuasin,NASA-NOAA20,Medium,3
+2025,1,Empat Lawang,NASA-NOAA20,Medium,2
+2025,1,Muara Enim,NASA-NOAA20,Medium,6
+2025,1,Musi Banyuasin,NASA-NOAA20,Medium,3
+2025,1,Musi Rawas,NASA-MODIS,Medium,1
+2025,1,Musi Rawas Utara,NASA-MODIS,Medium,2
+2025,1,Musi Rawas Utara,NASA-NOAA20,Medium,1
+2025,1,Ogan Ilir,NASA-MODIS,Medium,1
+2025,1,Ogan Ilir,NASA-NOAA20,Medium,3
+2025,1,Ogan Komering Ilir,NASA-NOAA20,Medium,6
+2025,1,Ogan Komering Ulu,NASA-NOAA20,Medium,1
+2025,1,Penukal Abab Lematang Ilir,NASA-NOAA20,Medium,3
+2025,2,Banyuasin,NASA-MODIS,Low,1
+2025,2,Banyuasin,NASA-NOAA20,Medium,7
+2025,2,Empat Lawang,NASA-NOAA20,Medium,3
+2025,2,Kota Pagar Alam,NASA-NOAA20,Medium,1
+2025,2,Kota Palembang,NASA-NOAA20,Medium,1
+2025,2,Muara Enim,NASA-MODIS,Medium,2
+2025,2,Muara Enim,NASA-NOAA20,Medium,6
+2025,2,Musi Banyuasin,NASA-MODIS,Medium,2
+2025,2,Musi Banyuasin,NASA-NOAA20,Medium,7
+2025,2,Musi Rawas,NASA-NOAA20,Medium,5
+2025,2,Musi Rawas Utara,NASA-NOAA20,Medium,1
+2025,2,Ogan Ilir,NASA-NOAA20,Medium,1
+2025,2,Ogan Komering Ilir,NASA-MODIS,Low,1
+2025,2,Ogan Komering Ilir,NASA-MODIS,Medium,9
+2025,2,Ogan Komering Ilir,NASA-NOAA20,Medium,5
+2025,2,Ogan Komering Ulu,NASA-NOAA20,Medium,1
+2025,2,Penukal Abab Lematang Ilir,NASA-MODIS,High,1
+2025,2,Penukal Abab Lematang Ilir,NASA-NOAA20,Medium,3
+2025,3,Empat Lawang,NASA-NOAA20,Medium,1
+2025,3,Kota Prabumulih,NASA-MODIS,Medium,1
+2025,3,Lahat,NASA-NOAA20,Low,2
+2025,3,Lahat,NASA-NOAA20,Medium,1
+2025,3,Muara Enim,NASA-MODIS,High,2
+2025,3,Muara Enim,NASA-MODIS,Low,1
+2025,3,Muara Enim,NASA-MODIS,Medium,3
+2025,3,Muara Enim,NASA-NOAA20,Low,1
+2025,3,Muara Enim,NASA-NOAA20,Medium,19
+2025,3,Musi Banyuasin,NASA-MODIS,Medium,1
+2025,3,Musi Banyuasin,NASA-NOAA20,Medium,1
+2025,3,Musi Rawas,NASA-NOAA20,Medium,3
+2025,3,Musi Rawas Utara,NASA-MODIS,Medium,3
+2025,3,Musi Rawas Utara,NASA-NOAA20,Medium,3
+2025,3,Ogan Ilir,NASA-NOAA20,Medium,1
+2025,3,Ogan Komering Ilir,NASA-MODIS,Low,2
+2025,3,Ogan Komering Ilir,NASA-MODIS,Medium,2
+2025,3,Ogan Komering Ilir,NASA-NOAA20,Medium,1
+2025,3,Ogan Komering Ulu,NASA-NOAA20,Medium,3
+2025,3,Ogan Komering Ulu Timur,NASA-NOAA20,Medium,1
+2025,3,Penukal Abab Lematang Ilir,NASA-MODIS,Low,1
+2025,3,Penukal Abab Lematang Ilir,NASA-NOAA20,Medium,1
+2025,4,Kota Lubuklinggau,NASA-NOAA20,Medium,2
+2025,4,Kota Prabumulih,NASA-NOAA20,Medium,1
+2025,4,Lahat,NASA-NOAA20,Medium,4
+2025,4,Muara Enim,NASA-MODIS,Low,1
+2025,4,Muara Enim,NASA-MODIS,Medium,13
+2025,4,Muara Enim,NASA-NOAA20,Medium,39
+2025,4,Musi Banyuasin,NASA-MODIS,Medium,5
+2025,4,Musi Banyuasin,NASA-NOAA20,Medium,7
+2025,4,Musi Rawas,NASA-MODIS,High,1
+2025,4,Musi Rawas,NASA-MODIS,Medium,3
+2025,4,Musi Rawas,NASA-NOAA20,Medium,6
+2025,4,Musi Rawas Utara,NASA-MODIS,High,2
+2025,4,Musi Rawas Utara,NASA-MODIS,Medium,5
+2025,4,Musi Rawas Utara,NASA-NOAA20,Low,3
+2025,4,Musi Rawas Utara,NASA-NOAA20,Medium,15
+2025,4,Ogan Ilir,NASA-MODIS,Medium,1
+2025,4,Ogan Ilir,NASA-NOAA20,Medium,5
+2025,4,Ogan Komering Ilir,NASA-MODIS,Medium,2
+2025,4,Ogan Komering Ilir,NASA-NOAA20,Medium,2
+2025,4,Ogan Komering Ulu,NASA-NOAA20,Medium,1
+2025,4,Ogan Komering Ulu Timur,NASA-NOAA20,Medium,2
+2025,4,Penukal Abab Lematang Ilir,NASA-MODIS,High,1
+2025,4,Penukal Abab Lematang Ilir,NASA-MODIS,Medium,4
+2025,4,Penukal Abab Lematang Ilir,NASA-NOAA20,Medium,4
+2025,5,Banyuasin,NASA-MODIS,Low,1
+2025,5,Banyuasin,NASA-MODIS,Medium,1
+2025,5,Banyuasin,NASA-NOAA20,Medium,1
+2025,5,Empat Lawang,NASA-MODIS,Medium,1
+2025,5,Empat Lawang,NASA-NOAA20,Medium,7
+2025,5,Kota Lubuklinggau,NASA-NOAA20,Medium,1
+2025,5,Kota Prabumulih,NASA-NOAA20,Medium,4
+2025,5,Lahat,NASA-MODIS,Low,1
+2025,5,Lahat,NASA-MODIS,Medium,1
+2025,5,Lahat,NASA-NOAA20,Medium,20
+2025,5,Muara Enim,NASA-MODIS,Low,1
+2025,5,Muara Enim,NASA-MODIS,Medium,15
+2025,5,Muara Enim,NASA-NOAA20,High,1
+2025,5,Muara Enim,NASA-NOAA20,Medium,58
+2025,5,Musi Banyuasin,NASA-MODIS,High,1
+2025,5,Musi Banyuasin,NASA-MODIS,Medium,8
+2025,5,Musi Banyuasin,NASA-NOAA20,Medium,36
+2025,5,Musi Rawas,NASA-MODIS,Medium,3
+2025,5,Musi Rawas,NASA-NOAA20,High,3
+2025,5,Musi Rawas,NASA-NOAA20,Medium,23
+2025,5,Musi Rawas Utara,NASA-MODIS,High,1
+2025,5,Musi Rawas Utara,NASA-MODIS,Medium,5
+2025,5,Musi Rawas Utara,NASA-NOAA20,Medium,27
+2025,5,Ogan Ilir,NASA-MODIS,Medium,1
+2025,5,Ogan Ilir,NASA-NOAA20,Medium,8
+2025,5,Ogan Komering Ilir,NASA-MODIS,Low,3
+2025,5,Ogan Komering Ilir,NASA-MODIS,Medium,6
+2025,5,Ogan Komering Ilir,NASA-NOAA20,Low,1
+2025,5,Ogan Komering Ilir,NASA-NOAA20,Medium,8
+2025,5,Ogan Komering Ulu,NASA-MODIS,Medium,2
+2025,5,Ogan Komering Ulu,NASA-NOAA20,Medium,9
+2025,5,Ogan Komering Ulu Selatan,NASA-MODIS,Medium,1
+2025,5,Ogan Komering Ulu Selatan,NASA-NOAA20,Medium,5
+2025,5,Ogan Komering Ulu Timur,NASA-MODIS,High,1
+2025,5,Ogan Komering Ulu Timur,NASA-MODIS,Medium,3
+2025,5,Ogan Komering Ulu Timur,NASA-NOAA20,Medium,6
+2025,5,Penukal Abab Lematang Ilir,NASA-MODIS,High,2
+2025,5,Penukal Abab Lematang Ilir,NASA-MODIS,Low,1
+2025,5,Penukal Abab Lematang Ilir,NASA-MODIS,Medium,8
+2025,5,Penukal Abab Lematang Ilir,NASA-NOAA20,Medium,26
+2025,6,Banyuasin,NASA-MODIS,Medium,1
+2025,6,Banyuasin,NASA-NOAA20,Medium,9
+2025,6,Empat Lawang,NASA-MODIS,Medium,1
+2025,6,Empat Lawang,NASA-NOAA20,Medium,5
+2025,6,Kota Lubuklinggau,NASA-NOAA20,Medium,2
+2025,6,Kota Pagar Alam,NASA-NOAA20,Medium,1
+2025,6,Kota Palembang,NASA-NOAA20,Medium,1
+2025,6,Lahat,NASA-MODIS,Low,1
+2025,6,Lahat,NASA-MODIS,Medium,5
+2025,6,Lahat,NASA-NOAA20,Low,3
+2025,6,Lahat,NASA-NOAA20,Medium,22
+2025,6,Muara Enim,NASA-MODIS,Medium,12
+2025,6,Muara Enim,NASA-NOAA20,Low,1
+2025,6,Muara Enim,NASA-NOAA20,Medium,48
+2025,6,Musi Banyuasin,NASA-MODIS,Medium,9
+2025,6,Musi Banyuasin,NASA-NOAA20,Medium,51
+2025,6,Musi Rawas,NASA-MODIS,High,1
+2025,6,Musi Rawas,NASA-MODIS,Medium,6
+2025,6,Musi Rawas,NASA-NOAA20,Medium,57
+2025,6,Musi Rawas Utara,NASA-MODIS,Medium,6
+2025,6,Musi Rawas Utara,NASA-NOAA20,Medium,26
+2025,6,Ogan Ilir,NASA-MODIS,Medium,2
+2025,6,Ogan Ilir,NASA-NOAA20,Medium,6
+2025,6,Ogan Komering Ilir,NASA-MODIS,Medium,1
+2025,6,Ogan Komering Ilir,NASA-NOAA20,Medium,4
+2025,6,Ogan Komering Ulu,NASA-MODIS,Medium,1
+2025,6,Ogan Komering Ulu,NASA-NOAA20,Medium,3
+2025,6,Ogan Komering Ulu Selatan,NASA-NOAA20,Medium,2
+2025,6,Ogan Komering Ulu Timur,NASA-MODIS,Medium,1
+2025,6,Penukal Abab Lematang Ilir,NASA-MODIS,High,2
+2025,6,Penukal Abab Lematang Ilir,NASA-MODIS,Medium,8
+2025,6,Penukal Abab Lematang Ilir,NASA-NOAA20,Medium,25
+2025,7,Banyuasin,NASA-MODIS,High,1
+2025,7,Banyuasin,NASA-MODIS,Low,1
+2025,7,Banyuasin,NASA-MODIS,Medium,6
+2025,7,Banyuasin,NASA-NOAA20,Medium,14
+2025,7,Empat Lawang,NASA-MODIS,High,1
+2025,7,Empat Lawang,NASA-MODIS,Medium,6
+2025,7,Empat Lawang,NASA-NOAA20,Medium,21
+2025,7,Kota Lubuklinggau,NASA-NOAA20,Medium,2
+2025,7,Kota Palembang,NASA-NOAA20,Medium,1
+2025,7,Kota Prabumulih,NASA-NOAA20,Medium,2
+2025,7,Lahat,NASA-MODIS,High,3
+2025,7,Lahat,NASA-MODIS,Medium,7
+2025,7,Lahat,NASA-NOAA20,Low,1
+2025,7,Lahat,NASA-NOAA20,Medium,66
+2025,7,Muara Enim,NASA-MODIS,Low,1
+2025,7,Muara Enim,NASA-MODIS,Medium,18
+2025,7,Muara Enim,NASA-NOAA20,High,1
+2025,7,Muara Enim,NASA-NOAA20,Low,1
+2025,7,Muara Enim,NASA-NOAA20,Medium,100
+2025,7,Musi Banyuasin,NASA-MODIS,High,6
+2025,7,Musi Banyuasin,NASA-MODIS,Medium,39
+2025,7,Musi Banyuasin,NASA-NOAA20,High,5
+2025,7,Musi Banyuasin,NASA-NOAA20,Low,1
+2025,7,Musi Banyuasin,NASA-NOAA20,Medium,121
+2025,7,Musi Rawas,NASA-MODIS,High,10
+2025,7,Musi Rawas,NASA-MODIS,Low,1
+2025,7,Musi Rawas,NASA-MODIS,Medium,28
+2025,7,Musi Rawas,NASA-NOAA20,High,1
+2025,7,Musi Rawas,NASA-NOAA20,Low,3
+2025,7,Musi Rawas,NASA-NOAA20,Medium,79
+2025,7,Musi Rawas Utara,NASA-MODIS,High,4
+2025,7,Musi Rawas Utara,NASA-MODIS,Low,1
+2025,7,Musi Rawas Utara,NASA-MODIS,Medium,22
+2025,7,Musi Rawas Utara,NASA-NOAA20,High,7
+2025,7,Musi Rawas Utara,NASA-NOAA20,Low,4
+2025,7,Musi Rawas Utara,NASA-NOAA20,Medium,76
+2025,7,Ogan Ilir,NASA-MODIS,High,1
+2025,7,Ogan Ilir,NASA-MODIS,Medium,3
+2025,7,Ogan Ilir,NASA-NOAA20,Medium,20
+2025,7,Ogan Komering Ilir,NASA-MODIS,High,1
+2025,7,Ogan Komering Ilir,NASA-MODIS,Low,1
+2025,7,Ogan Komering Ilir,NASA-MODIS,Medium,10
+2025,7,Ogan Komering Ilir,NASA-NOAA20,High,5
+2025,7,Ogan Komering Ilir,NASA-NOAA20,Medium,26
+2025,7,Ogan Komering Ulu,NASA-MODIS,Medium,7
+2025,7,Ogan Komering Ulu,NASA-NOAA20,High,1
+2025,7,Ogan Komering Ulu,NASA-NOAA20,Medium,17
+2025,7,Ogan Komering Ulu Selatan,NASA-NOAA20,Medium,4
+2025,7,Ogan Komering Ulu Timur,NASA-MODIS,Medium,5
+2025,7,Ogan Komering Ulu Timur,NASA-NOAA20,Medium,14
+2025,7,Penukal Abab Lematang Ilir,NASA-MODIS,High,5
+2025,7,Penukal Abab Lematang Ilir,NASA-MODIS,Medium,14
+2025,7,Penukal Abab Lematang Ilir,NASA-NOAA20,High,1
+2025,7,Penukal Abab Lematang Ilir,NASA-NOAA20,Low,1
+2025,7,Penukal Abab Lematang Ilir,NASA-NOAA20,Medium,23
+2025,8,Banyuasin,NASA-MODIS,Medium,1
+2025,8,Banyuasin,NASA-NOAA20,Medium,25
+2025,8,Empat Lawang,NASA-MODIS,Medium,3
+2025,8,Empat Lawang,NASA-NOAA20,High,4
+2025,8,Empat Lawang,NASA-NOAA20,Medium,32
+2025,8,Kota Lubuklinggau,NASA-MODIS,Medium,5
+2025,8,Kota Lubuklinggau,NASA-NOAA20,Medium,2
+2025,8,Kota Prabumulih,NASA-MODIS,Medium,1
+2025,8,Kota Prabumulih,NASA-NOAA20,Medium,3
+2025,8,Lahat,NASA-MODIS,Medium,6
+2025,8,Lahat,NASA-NOAA20,Medium,40
+2025,8,Muara Enim,NASA-MODIS,Low,1
+2025,8,Muara Enim,NASA-MODIS,Medium,10
+2025,8,Muara Enim,NASA-NOAA20,Medium,44
+2025,8,Musi Banyuasin,NASA-MODIS,High,11
+2025,8,Musi Banyuasin,NASA-MODIS,Low,1
+2025,8,Musi Banyuasin,NASA-MODIS,Medium,29
+2025,8,Musi Banyuasin,NASA-NOAA20,High,1
+2025,8,Musi Banyuasin,NASA-NOAA20,Low,2
+2025,8,Musi Banyuasin,NASA-NOAA20,Medium,81
+2025,8,Musi Rawas,NASA-MODIS,High,1
+2025,8,Musi Rawas,NASA-MODIS,Low,1
+2025,8,Musi Rawas,NASA-MODIS,Medium,21
+2025,8,Musi Rawas,NASA-NOAA20,Medium,45
+2025,8,Musi Rawas Utara,NASA-MODIS,High,1
+2025,8,Musi Rawas Utara,NASA-MODIS,Low,1
+2025,8,Musi Rawas Utara,NASA-MODIS,Medium,11
+2025,8,Musi Rawas Utara,NASA-NOAA20,Medium,21
+2025,8,Ogan Ilir,NASA-MODIS,Medium,6
+2025,8,Ogan Ilir,NASA-NOAA20,High,1
+2025,8,Ogan Ilir,NASA-NOAA20,Medium,20
+2025,8,Ogan Komering Ilir,NASA-MODIS,Low,3
+2025,8,Ogan Komering Ilir,NASA-MODIS,Medium,7
+2025,8,Ogan Komering Ilir,NASA-NOAA20,Medium,17
+2025,8,Ogan Komering Ulu,NASA-MODIS,High,1
+2025,8,Ogan Komering Ulu,NASA-MODIS,Medium,7
+2025,8,Ogan Komering Ulu,NASA-NOAA20,High,1
+2025,8,Ogan Komering Ulu,NASA-NOAA20,Medium,38
+2025,8,Ogan Komering Ulu Selatan,NASA-MODIS,Medium,3
+2025,8,Ogan Komering Ulu Selatan,NASA-NOAA20,Medium,7
+2025,8,Ogan Komering Ulu Timur,NASA-MODIS,Medium,3
+2025,8,Ogan Komering Ulu Timur,NASA-NOAA20,Medium,6
+2025,8,Penukal Abab Lematang Ilir,NASA-MODIS,High,3
+2025,8,Penukal Abab Lematang Ilir,NASA-MODIS,Medium,9
+2025,8,Penukal Abab Lematang Ilir,NASA-NOAA20,Medium,11
+2025,9,Banyuasin,NASA-MODIS,Low,1
+2025,9,Banyuasin,NASA-MODIS,Medium,5
+2025,9,Banyuasin,NASA-NOAA20,Low,4
+2025,9,Banyuasin,NASA-NOAA20,Medium,22
+2025,9,Empat Lawang,NASA-MODIS,Medium,4
+2025,9,Empat Lawang,NASA-NOAA20,Low,1
+2025,9,Empat Lawang,NASA-NOAA20,Medium,32
+2025,9,Kota Lubuklinggau,NASA-MODIS,Medium,1
+2025,9,Kota Lubuklinggau,NASA-NOAA20,Medium,3
+2025,9,Kota Palembang,NASA-NOAA20,Medium,1
+2025,9,Kota Prabumulih,NASA-MODIS,Medium,2
+2025,9,Kota Prabumulih,NASA-NOAA20,Medium,3
+2025,9,Lahat,NASA-MODIS,High,1
+2025,9,Lahat,NASA-MODIS,Low,1
+2025,9,Lahat,NASA-MODIS,Medium,9
+2025,9,Lahat,NASA-NOAA20,Low,5
+2025,9,Lahat,NASA-NOAA20,Medium,55
+2025,9,Muara Enim,NASA-MODIS,High,2
+2025,9,Muara Enim,NASA-MODIS,Medium,9
+2025,9,Muara Enim,NASA-NOAA20,Low,4
+2025,9,Muara Enim,NASA-NOAA20,Medium,59
+2025,9,Musi Banyuasin,NASA-MODIS,Medium,39
+2025,9,Musi Banyuasin,NASA-NOAA20,High,2
+2025,9,Musi Banyuasin,NASA-NOAA20,Low,9
+2025,9,Musi Banyuasin,NASA-NOAA20,Medium,86
+2025,9,Musi Rawas,NASA-MODIS,Medium,23
+2025,9,Musi Rawas,NASA-NOAA20,High,4
+2025,9,Musi Rawas,NASA-NOAA20,Low,13
+2025,9,Musi Rawas,NASA-NOAA20,Medium,83
+2025,9,Musi Rawas Utara,NASA-MODIS,High,8
+2025,9,Musi Rawas Utara,NASA-MODIS,Low,1
+2025,9,Musi Rawas Utara,NASA-MODIS,Medium,14
+2025,9,Musi Rawas Utara,NASA-NOAA20,High,2
+2025,9,Musi Rawas Utara,NASA-NOAA20,Low,8
+2025,9,Musi Rawas Utara,NASA-NOAA20,Medium,58
+2025,9,Ogan Ilir,NASA-MODIS,High,4
+2025,9,Ogan Ilir,NASA-MODIS,Medium,4
+2025,9,Ogan Ilir,NASA-NOAA20,High,3
+2025,9,Ogan Ilir,NASA-NOAA20,Low,1
+2025,9,Ogan Ilir,NASA-NOAA20,Medium,20
+2025,9,Ogan Komering Ilir,NASA-MODIS,High,4
+2025,9,Ogan Komering Ilir,NASA-MODIS,Medium,10
+2025,9,Ogan Komering Ilir,NASA-NOAA20,High,3
+2025,9,Ogan Komering Ilir,NASA-NOAA20,Low,4
+2025,9,Ogan Komering Ilir,NASA-NOAA20,Medium,59
+2025,9,Ogan Komering Ulu,NASA-MODIS,High,3
+2025,9,Ogan Komering Ulu,NASA-MODIS,Medium,18
+2025,9,Ogan Komering Ulu,NASA-NOAA20,Low,7
+2025,9,Ogan Komering Ulu,NASA-NOAA20,Medium,73
+2025,9,Ogan Komering Ulu Selatan,NASA-MODIS,High,4
+2025,9,Ogan Komering Ulu Selatan,NASA-MODIS,Low,1
+2025,9,Ogan Komering Ulu Selatan,NASA-MODIS,Medium,12
+2025,9,Ogan Komering Ulu Selatan,NASA-NOAA20,Low,6
+2025,9,Ogan Komering Ulu Selatan,NASA-NOAA20,Medium,49
+2025,9,Ogan Komering Ulu Timur,NASA-MODIS,Medium,2
+2025,9,Ogan Komering Ulu Timur,NASA-NOAA20,Low,1
+2025,9,Ogan Komering Ulu Timur,NASA-NOAA20,Medium,15
+2025,9,Penukal Abab Lematang Ilir,NASA-MODIS,High,1
+2025,9,Penukal Abab Lematang Ilir,NASA-MODIS,Medium,6
+2025,9,Penukal Abab Lematang Ilir,NASA-NOAA20,Low,2
+2025,9,Penukal Abab Lematang Ilir,NASA-NOAA20,Medium,26
+2025,10,Banyuasin,NASA-MODIS,Medium,3
+2025,10,Banyuasin,NASA-NOAA20,Low,1
+2025,10,Banyuasin,NASA-NOAA20,Medium,9
+2025,10,Empat Lawang,NASA-NOAA20,Low,1
+2025,10,Empat Lawang,NASA-NOAA20,Medium,20
+2025,10,Kota Lubuklinggau,NASA-NOAA20,Low,1
+2025,10,Kota Lubuklinggau,NASA-NOAA20,Medium,1
+2025,10,Kota Prabumulih,NASA-NOAA20,Medium,2
+2025,10,Lahat,NASA-MODIS,Low,1
+2025,10,Lahat,NASA-MODIS,Medium,9
+2025,10,Lahat,NASA-NOAA20,Low,1
+2025,10,Lahat,NASA-NOAA20,Medium,45
+2025,10,Muara Enim,NASA-MODIS,Medium,5
+2025,10,Muara Enim,NASA-NOAA20,Low,1
+2025,10,Muara Enim,NASA-NOAA20,Medium,29
+2025,10,Musi Banyuasin,NASA-MODIS,Medium,4
+2025,10,Musi Banyuasin,NASA-NOAA20,Medium,36
+2025,10,Musi Rawas,NASA-MODIS,Medium,11
+2025,10,Musi Rawas,NASA-NOAA20,Low,2
+2025,10,Musi Rawas,NASA-NOAA20,Medium,24
+2025,10,Musi Rawas Utara,NASA-MODIS,High,2
+2025,10,Musi Rawas Utara,NASA-MODIS,Low,1
+2025,10,Musi Rawas Utara,NASA-MODIS,Medium,5
+2025,10,Musi Rawas Utara,NASA-NOAA20,Low,6
+2025,10,Musi Rawas Utara,NASA-NOAA20,Medium,48
+2025,10,Ogan Ilir,NASA-MODIS,Medium,5
+2025,10,Ogan Ilir,NASA-NOAA20,Medium,9
+2025,10,Ogan Komering Ilir,NASA-MODIS,Low,2
+2025,10,Ogan Komering Ilir,NASA-MODIS,Medium,4
+2025,10,Ogan Komering Ilir,NASA-NOAA20,Low,1
+2025,10,Ogan Komering Ilir,NASA-NOAA20,Medium,19
+2025,10,Ogan Komering Ulu,NASA-MODIS,Medium,6
+2025,10,Ogan Komering Ulu,NASA-NOAA20,High,1
+2025,10,Ogan Komering Ulu,NASA-NOAA20,Low,1
+2025,10,Ogan Komering Ulu,NASA-NOAA20,Medium,46
+2025,10,Ogan Komering Ulu Selatan,NASA-MODIS,High,1
+2025,10,Ogan Komering Ulu Selatan,NASA-MODIS,Medium,5
+2025,10,Ogan Komering Ulu Selatan,NASA-NOAA20,Medium,64
+2025,10,Ogan Komering Ulu Timur,NASA-MODIS,Medium,2
+2025,10,Ogan Komering Ulu Timur,NASA-NOAA20,Medium,6
+2025,10,Penukal Abab Lematang Ilir,NASA-MODIS,Medium,1
+2025,10,Penukal Abab Lematang Ilir,NASA-NOAA20,High,1
+2025,10,Penukal Abab Lematang Ilir,NASA-NOAA20,Medium,10
+2025,11,Banyuasin,NASA-NOAA20,Medium,10
+2025,11,Empat Lawang,NASA-NOAA20,Medium,11
+2025,11,Kota Lubuklinggau,NASA-NOAA20,Medium,3
+2025,11,Lahat,NASA-MODIS,Medium,7
+2025,11,Lahat,NASA-NOAA20,Low,1
+2025,11,Lahat,NASA-NOAA20,Medium,27
+2025,11,Muara Enim,NASA-MODIS,High,2
+2025,11,Muara Enim,NASA-MODIS,Medium,6
+2025,11,Muara Enim,NASA-NOAA20,Medium,21
+2025,11,Musi Banyuasin,NASA-MODIS,High,1
+2025,11,Musi Banyuasin,NASA-MODIS,Medium,3
+2025,11,Musi Banyuasin,NASA-NOAA20,High,1
+2025,11,Musi Banyuasin,NASA-NOAA20,Low,1
+2025,11,Musi Banyuasin,NASA-NOAA20,Medium,16
+2025,11,Musi Rawas,NASA-MODIS,High,3
+2025,11,Musi Rawas,NASA-MODIS,Low,1
+2025,11,Musi Rawas,NASA-MODIS,Medium,5
+2025,11,Musi Rawas,NASA-NOAA20,High,1
+2025,11,Musi Rawas,NASA-NOAA20,Low,4
+2025,11,Musi Rawas,NASA-NOAA20,Medium,22
+2025,11,Musi Rawas Utara,NASA-MODIS,High,1
+2025,11,Musi Rawas Utara,NASA-MODIS,Medium,6
+2025,11,Musi Rawas Utara,NASA-NOAA20,Low,1
+2025,11,Musi Rawas Utara,NASA-NOAA20,Medium,22
+2025,11,Ogan Ilir,NASA-MODIS,High,1
+2025,11,Ogan Ilir,NASA-MODIS,Medium,3
+2025,11,Ogan Ilir,NASA-NOAA20,Medium,2
+2025,11,Ogan Komering Ilir,NASA-MODIS,High,1
+2025,11,Ogan Komering Ilir,NASA-MODIS,Medium,4
+2025,11,Ogan Komering Ilir,NASA-NOAA20,Low,2
+2025,11,Ogan Komering Ilir,NASA-NOAA20,Medium,4
+2025,11,Ogan Komering Ulu,NASA-MODIS,High,1
+2025,11,Ogan Komering Ulu,NASA-MODIS,Medium,1
+2025,11,Ogan Komering Ulu,NASA-NOAA20,Medium,8
+2025,11,Ogan Komering Ulu Selatan,NASA-MODIS,Medium,1
+2025,11,Ogan Komering Ulu Selatan,NASA-NOAA20,Medium,9
+2025,11,Ogan Komering Ulu Timur,NASA-MODIS,Medium,3
+2025,11,Ogan Komering Ulu Timur,NASA-NOAA20,Medium,3
+2025,11,Penukal Abab Lematang Ilir,NASA-MODIS,Medium,4
+2025,11,Penukal Abab Lematang Ilir,NASA-NOAA20,Medium,5
+2025,12,Empat Lawang,NASA-NOAA20,Medium,3
+2025,12,Kota Pagar Alam,NASA-NOAA20,Medium,3
+2025,12,Lahat,NASA-NOAA20,Medium,9
+2025,12,Muara Enim,NASA-MODIS,Medium,1
+2025,12,Muara Enim,NASA-NOAA20,Medium,5
+2025,12,Musi Banyuasin,NASA-NOAA20,Medium,1
+2025,12,Musi Rawas,NASA-NOAA20,Medium,4
+2025,12,Musi Rawas Utara,NASA-MODIS,Medium,2
+2025,12,Musi Rawas Utara,NASA-NOAA20,Medium,2
+2025,12,Ogan Ilir,NASA-NOAA20,Medium,1
+2025,12,Ogan Komering Ilir,NASA-NOAA20,Medium,1
+2025,12,Ogan Komering Ulu,NASA-NOAA20,Medium,1
+2025,12,Ogan Komering Ulu Selatan,NASA-NOAA20,Medium,2
+2025,12,Penukal Abab Lematang Ilir,NASA-MODIS,High,1
+2025,12,Penukal Abab Lematang Ilir,NASA-NOAA20,Medium,2
+2026,1,Banyuasin,NASA-NOAA20,Medium,1
+2026,1,Kota Prabumulih,NASA-MODIS,Medium,1
+2026,1,Lahat,NASA-MODIS,Low,1
+2026,1,Lahat,NASA-MODIS,Medium,1
+2026,1,Lahat,NASA-NOAA20,Medium,4
+2026,1,Muara Enim,NASA-MODIS,High,1
+2026,1,Muara Enim,NASA-MODIS,Medium,6
+2026,1,Muara Enim,NASA-NOAA20,Medium,7
+2026,1,Musi Banyuasin,NASA-MODIS,Medium,2
+2026,1,Musi Banyuasin,NASA-NOAA20,Medium,13
+2026,1,Musi Rawas,NASA-NOAA20,Medium,6
+2026,1,Musi Rawas Utara,NASA-MODIS,High,2
+2026,1,Musi Rawas Utara,NASA-MODIS,Low,2
+2026,1,Musi Rawas Utara,NASA-MODIS,Medium,12
+2026,1,Musi Rawas Utara,NASA-NOAA20,Medium,13
+2026,1,Ogan Ilir,NASA-NOAA20,Medium,2
+2026,1,Ogan Komering Ulu Selatan,NASA-NOAA20,Medium,1
+2026,1,Penukal Abab Lematang Ilir,NASA-MODIS,High,1
+2026,1,Penukal Abab Lematang Ilir,NASA-MODIS,Low,1
+2026,1,Penukal Abab Lematang Ilir,NASA-MODIS,Medium,5
+2026,1,Penukal Abab Lematang Ilir,NASA-NOAA20,Medium,1
+2026,2,Banyuasin,NASA-NOAA20,Medium,4
+2026,2,Lahat,NASA-MODIS,Medium,2
+2026,2,Lahat,NASA-NOAA20,Medium,7
+2026,2,Muara Enim,NASA-MODIS,Medium,1
+2026,2,Muara Enim,NASA-NOAA20,Medium,3
+2026,2,Musi Banyuasin,NASA-MODIS,Medium,2
+2026,2,Musi Banyuasin,NASA-NOAA20,High,1
+2026,2,Musi Banyuasin,NASA-NOAA20,Medium,6
+2026,2,Musi Rawas,NASA-NOAA20,Medium,1
+2026,2,Musi Rawas Utara,NASA-MODIS,Medium,1
+2026,2,Musi Rawas Utara,NASA-NOAA20,Medium,5
+2026,2,Ogan Ilir,NASA-MODIS,Medium,3
+2026,2,Ogan Komering Ilir,NASA-MODIS,Medium,3
+2026,2,Ogan Komering Ilir,NASA-NOAA20,Medium,6
+2026,2,Ogan Komering Ulu,NASA-NOAA20,Medium,1
+2026,2,Ogan Komering Ulu Timur,NASA-MODIS,Medium,1
+2026,2,Penukal Abab Lematang Ilir,NASA-NOAA20,Medium,1
+2026,3,Banyuasin,NASA-MODIS,High,3
+2026,3,Banyuasin,NASA-MODIS,Low,1
+2026,3,Banyuasin,NASA-MODIS,Medium,2
+2026,3,Banyuasin,NASA-NOAA20,Low,2
+2026,3,Banyuasin,NASA-NOAA20,Medium,19
+2026,3,Empat Lawang,NASA-NOAA20,Medium,5
+2026,3,Kota Lubuklinggau,NASA-NOAA20,Medium,1
+2026,3,Kota Pagar Alam,NASA-NOAA20,Medium,1
+2026,3,Lahat,NASA-MODIS,Medium,4
+2026,3,Lahat,NASA-NOAA20,Low,1
+2026,3,Lahat,NASA-NOAA20,Medium,15
+2026,3,Muara Enim,NASA-MODIS,Medium,2
+2026,3,Muara Enim,NASA-NOAA20,Low,1
+2026,3,Muara Enim,NASA-NOAA20,Medium,18
+2026,3,Musi Banyuasin,NASA-MODIS,Low,3
+2026,3,Musi Banyuasin,NASA-MODIS,Medium,8
+2026,3,Musi Banyuasin,NASA-NOAA20,Low,1
+2026,3,Musi Banyuasin,NASA-NOAA20,Medium,36
+2026,3,Musi Rawas,NASA-MODIS,High,1
+2026,3,Musi Rawas,NASA-MODIS,Medium,3
+2026,3,Musi Rawas,NASA-NOAA20,Medium,10
+2026,3,Musi Rawas Utara,NASA-MODIS,Medium,2
+2026,3,Musi Rawas Utara,NASA-NOAA20,Low,1
+2026,3,Musi Rawas Utara,NASA-NOAA20,Medium,17
+2026,3,Ogan Ilir,NASA-NOAA20,Medium,6
+2026,3,Ogan Komering Ilir,NASA-MODIS,Medium,6
+2026,3,Ogan Komering Ilir,NASA-NOAA20,Medium,16
+2026,3,Ogan Komering Ulu,NASA-MODIS,High,1
+2026,3,Ogan Komering Ulu,NASA-NOAA20,Medium,3
+2026,3,Ogan Komering Ulu Selatan,NASA-MODIS,Medium,1
+2026,3,Ogan Komering Ulu Timur,NASA-NOAA20,Medium,4
+2026,3,Penukal Abab Lematang Ilir,NASA-MODIS,Medium,2
+2026,3,Penukal Abab Lematang Ilir,NASA-NOAA20,Medium,17
+2026,4,Banyuasin,NASA-MODIS,Medium,1
+2026,4,Banyuasin,NASA-NOAA20,Medium,5
+2026,4,Kota Palembang,NASA-NOAA20,Medium,6
+2026,4,Kota Prabumulih,NASA-NOAA20,Medium,2
+2026,4,Lahat,NASA-MODIS,Medium,4
+2026,4,Lahat,NASA-NOAA20,High,1
+2026,4,Lahat,NASA-NOAA20,Medium,32
+2026,4,Muara Enim,NASA-MODIS,Medium,5
+2026,4,Muara Enim,NASA-NOAA20,Medium,41
+2026,4,Musi Banyuasin,NASA-MODIS,High,1
+2026,4,Musi Banyuasin,NASA-MODIS,Medium,5
+2026,4,Musi Banyuasin,NASA-NOAA20,Medium,22
+2026,4,Musi Rawas,NASA-MODIS,High,1
+2026,4,Musi Rawas,NASA-MODIS,Medium,2
+2026,4,Musi Rawas,NASA-NOAA20,Low,1
+2026,4,Musi Rawas,NASA-NOAA20,Medium,17
+2026,4,Musi Rawas Utara,NASA-MODIS,High,2
+2026,4,Musi Rawas Utara,NASA-MODIS,Medium,7
+2026,4,Musi Rawas Utara,NASA-NOAA20,Low,2
+2026,4,Musi Rawas Utara,NASA-NOAA20,Medium,12
+2026,4,Ogan Ilir,NASA-MODIS,Medium,4
+2026,4,Ogan Ilir,NASA-NOAA20,Medium,9
+2026,4,Ogan Komering Ilir,NASA-MODIS,Medium,5
+2026,4,Ogan Komering Ilir,NASA-NOAA20,Medium,6
+2026,4,Ogan Komering Ulu,NASA-NOAA20,Medium,10
+2026,4,Ogan Komering Ulu Selatan,NASA-NOAA20,Medium,1
+2026,4,Ogan Komering Ulu Timur,NASA-NOAA20,Medium,3
+2026,4,Penukal Abab Lematang Ilir,NASA-MODIS,Medium,2
+2026,4,Penukal Abab Lematang Ilir,NASA-NOAA20,Medium,14
+2026,5,Banyuasin,NASA-MODIS,Low,1
+2026,5,Banyuasin,NASA-MODIS,Medium,3
+2026,5,Banyuasin,NASA-NOAA20,Medium,9
+2026,5,Empat Lawang,NASA-MODIS,Medium,1
+2026,5,Empat Lawang,NASA-NOAA20,Medium,2
+2026,5,Kota Lubuklinggau,NASA-MODIS,Medium,2
+2026,5,Kota Lubuklinggau,NASA-NOAA20,Medium,3
+2026,5,Kota Palembang,NASA-MODIS,Medium,1
+2026,5,Kota Palembang,NASA-NOAA20,Medium,4
+2026,5,Kota Prabumulih,NASA-NOAA20,Medium,3
+2026,5,Lahat,NASA-MODIS,High,1
+2026,5,Lahat,NASA-MODIS,Low,1
+2026,5,Lahat,NASA-MODIS,Medium,19
+2026,5,Lahat,NASA-NOAA20,High,1
+2026,5,Lahat,NASA-NOAA20,Medium,71
+2026,5,Muara Enim,NASA-MODIS,Medium,5
+2026,5,Muara Enim,NASA-NOAA20,Low,1
+2026,5,Muara Enim,NASA-NOAA20,Medium,58
+2026,5,Musi Banyuasin,NASA-MODIS,High,9
+2026,5,Musi Banyuasin,NASA-MODIS,Medium,11
+2026,5,Musi Banyuasin,NASA-NOAA20,Low,1
+2026,5,Musi Banyuasin,NASA-NOAA20,Medium,28
+2026,5,Musi Rawas,NASA-MODIS,High,2
+2026,5,Musi Rawas,NASA-MODIS,Medium,17
+2026,5,Musi Rawas,NASA-NOAA20,Medium,28
+2026,5,Musi Rawas Utara,NASA-MODIS,Medium,11
+2026,5,Musi Rawas Utara,NASA-NOAA20,Low,1
+2026,5,Musi Rawas Utara,NASA-NOAA20,Medium,29
+2026,5,Ogan Ilir,NASA-MODIS,High,2
+2026,5,Ogan Ilir,NASA-MODIS,Medium,5
+2026,5,Ogan Ilir,NASA-NOAA20,Medium,4
+2026,5,Ogan Komering Ilir,NASA-MODIS,High,1
+2026,5,Ogan Komering Ilir,NASA-MODIS,Medium,1
+2026,5,Ogan Komering Ilir,NASA-NOAA20,High,2
+2026,5,Ogan Komering Ilir,NASA-NOAA20,Medium,9
+2026,5,Ogan Komering Ulu,NASA-MODIS,Medium,3
+2026,5,Ogan Komering Ulu,NASA-NOAA20,Medium,11
+2026,5,Ogan Komering Ulu Selatan,NASA-MODIS,Medium,5
+2026,5,Ogan Komering Ulu Selatan,NASA-NOAA20,Medium,8
+2026,5,Ogan Komering Ulu Timur,NASA-MODIS,Medium,3
+2026,5,Ogan Komering Ulu Timur,NASA-NOAA20,Medium,4
+2026,5,Penukal Abab Lematang Ilir,NASA-MODIS,High,4
+2026,5,Penukal Abab Lematang Ilir,NASA-MODIS,Medium,16
+2026,5,Penukal Abab Lematang Ilir,NASA-NOAA20,Medium,11
+2026,6,Banyuasin,NASA-MODIS,Low,1
+2026,6,Banyuasin,NASA-MODIS,Medium,5
+2026,6,Banyuasin,NASA-NOAA20,Medium,48
+2026,6,Empat Lawang,NASA-MODIS,Medium,8
+2026,6,Empat Lawang,NASA-NOAA20,Medium,8
+2026,6,Kota Lubuklinggau,NASA-MODIS,Medium,1
+2026,6,Kota Lubuklinggau,NASA-NOAA20,Medium,4
+2026,6,Kota Pagar Alam,NASA-NOAA20,Medium,1
+2026,6,Kota Prabumulih,NASA-MODIS,Medium,1
+2026,6,Kota Prabumulih,NASA-NOAA20,Medium,11
+2026,6,Lahat,NASA-MODIS,Medium,23
+2026,6,Lahat,NASA-NOAA20,Low,3
+2026,6,Lahat,NASA-NOAA20,Medium,107
+2026,6,Muara Enim,NASA-MODIS,Medium,14
+2026,6,Muara Enim,NASA-NOAA20,Low,3
+2026,6,Muara Enim,NASA-NOAA20,Medium,121
+2026,6,Musi Banyuasin,NASA-MODIS,High,1
+2026,6,Musi Banyuasin,NASA-MODIS,Medium,6
+2026,6,Musi Banyuasin,NASA-NOAA20,Medium,55
+2026,6,Musi Rawas,NASA-MODIS,Medium,4
+2026,6,Musi Rawas,NASA-NOAA20,High,1
+2026,6,Musi Rawas,NASA-NOAA20,Medium,21
+2026,6,Musi Rawas Utara,NASA-MODIS,Medium,4
+2026,6,Musi Rawas Utara,NASA-NOAA20,Low,1
+2026,6,Musi Rawas Utara,NASA-NOAA20,Medium,29
+2026,6,Ogan Ilir,NASA-MODIS,High,2
+2026,6,Ogan Ilir,NASA-MODIS,Medium,5
+2026,6,Ogan Ilir,NASA-NOAA20,Medium,18
+2026,6,Ogan Komering Ilir,NASA-MODIS,High,1
+2026,6,Ogan Komering Ilir,NASA-MODIS,Medium,9
+2026,6,Ogan Komering Ilir,NASA-NOAA20,High,1
+2026,6,Ogan Komering Ilir,NASA-NOAA20,Medium,39
+2026,6,Ogan Komering Ulu,NASA-MODIS,Medium,4
+2026,6,Ogan Komering Ulu,NASA-NOAA20,Medium,17
+2026,6,Ogan Komering Ulu Selatan,NASA-NOAA20,Low,1
+2026,6,Ogan Komering Ulu Selatan,NASA-NOAA20,Medium,2
+2026,6,Ogan Komering Ulu Timur,NASA-MODIS,Medium,6
+2026,6,Ogan Komering Ulu Timur,NASA-NOAA20,Medium,12
+2026,6,Penukal Abab Lematang Ilir,NASA-MODIS,High,1
+2026,6,Penukal Abab Lematang Ilir,NASA-MODIS,Medium,8
+2026,6,Penukal Abab Lematang Ilir,NASA-NOAA20,Medium,16
+2026,7,Banyuasin,NASA-MODIS,High,3
+2026,7,Banyuasin,NASA-MODIS,Low,3
+2026,7,Banyuasin,NASA-MODIS,Medium,18
+2026,7,Banyuasin,NASA-NOAA20,High,1
+2026,7,Banyuasin,NASA-NOAA20,Medium,98
+2026,7,Empat Lawang,NASA-MODIS,Medium,3
+2026,7,Empat Lawang,NASA-NOAA20,High,1
+2026,7,Empat Lawang,NASA-NOAA20,Medium,9
+2026,7,Kota Lubuklinggau,NASA-MODIS,Medium,1
+2026,7,Kota Palembang,NASA-NOAA20,Medium,3
+2026,7,Kota Prabumulih,NASA-MODIS,Medium,1
+2026,7,Kota Prabumulih,NASA-NOAA20,Medium,8
+2026,7,Lahat,NASA-MODIS,High,1
+2026,7,Lahat,NASA-MODIS,Medium,21
+2026,7,Lahat,NASA-NOAA20,Medium,132
+2026,7,Muara Enim,NASA-MODIS,High,7
+2026,7,Muara Enim,NASA-MODIS,Low,1
+2026,7,Muara Enim,NASA-MODIS,Medium,26
+2026,7,Muara Enim,NASA-NOAA20,Low,3
+2026,7,Muara Enim,NASA-NOAA20,Medium,174
+2026,7,Musi Banyuasin,NASA-MODIS,High,7
+2026,7,Musi Banyuasin,NASA-MODIS,Low,2
+2026,7,Musi Banyuasin,NASA-MODIS,Medium,61
+2026,7,Musi Banyuasin,NASA-NOAA20,Medium,186
+2026,7,Musi Rawas,NASA-MODIS,High,6
+2026,7,Musi Rawas,NASA-MODIS,Medium,12
+2026,7,Musi Rawas,NASA-NOAA20,High,1
+2026,7,Musi Rawas,NASA-NOAA20,Medium,40
+2026,7,Musi Rawas Utara,NASA-MODIS,High,10
+2026,7,Musi Rawas Utara,NASA-MODIS,Low,1
+2026,7,Musi Rawas Utara,NASA-MODIS,Medium,22
+2026,7,Musi Rawas Utara,NASA-NOAA20,High,4
+2026,7,Musi Rawas Utara,NASA-NOAA20,Low,1
+2026,7,Musi Rawas Utara,NASA-NOAA20,Medium,72
+2026,7,Ogan Ilir,NASA-MODIS,High,4
+2026,7,Ogan Ilir,NASA-MODIS,Low,1
+2026,7,Ogan Ilir,NASA-MODIS,Medium,13
+2026,7,Ogan Ilir,NASA-NOAA20,High,1
+2026,7,Ogan Ilir,NASA-NOAA20,Low,1
+2026,7,Ogan Ilir,NASA-NOAA20,Medium,75
+2026,7,Ogan Komering Ilir,NASA-MODIS,High,4
+2026,7,Ogan Komering Ilir,NASA-MODIS,Low,2
+2026,7,Ogan Komering Ilir,NASA-MODIS,Medium,36
+2026,7,Ogan Komering Ilir,NASA-NOAA20,High,2
+2026,7,Ogan Komering Ilir,NASA-NOAA20,Low,1
+2026,7,Ogan Komering Ilir,NASA-NOAA20,Medium,100
+2026,7,Ogan Komering Ulu,NASA-MODIS,Medium,13
+2026,7,Ogan Komering Ulu,NASA-NOAA20,Low,1
+2026,7,Ogan Komering Ulu,NASA-NOAA20,Medium,45
+2026,7,Ogan Komering Ulu Selatan,NASA-MODIS,Medium,3
+2026,7,Ogan Komering Ulu Selatan,NASA-NOAA20,High,1
+2026,7,Ogan Komering Ulu Selatan,NASA-NOAA20,Medium,17
+2026,7,Ogan Komering Ulu Timur,NASA-MODIS,High,2
+2026,7,Ogan Komering Ulu Timur,NASA-MODIS,Medium,12
+2026,7,Ogan Komering Ulu Timur,NASA-NOAA20,Low,1
+2026,7,Ogan Komering Ulu Timur,NASA-NOAA20,Medium,46
+2026,7,Penukal Abab Lematang Ilir,NASA-MODIS,High,1
+2026,7,Penukal Abab Lematang Ilir,NASA-MODIS,Low,1
+2026,7,Penukal Abab Lematang Ilir,NASA-MODIS,Medium,20
+2026,7,Penukal Abab Lematang Ilir,NASA-NOAA20,High,1
+2026,7,Penukal Abab Lematang Ilir,NASA-NOAA20,Medium,26
+2026,8,Banyuasin,NASA-MODIS,High,69
+2026,8,Banyuasin,NASA-MODIS,Low,14
+2026,8,Banyuasin,NASA-MODIS,Medium,138
+2026,8,Banyuasin,NASA-NOAA20,High,23
+2026,8,Banyuasin,NASA-NOAA20,Low,53
+2026,8,Banyuasin,NASA-NOAA20,Medium,827
+2026,8,Empat Lawang,NASA-MODIS,High,2
+2026,8,Empat Lawang,NASA-MODIS,Medium,21
+2026,8,Empat Lawang,NASA-NOAA20,High,4
+2026,8,Empat Lawang,NASA-NOAA20,Medium,65
+2026,8,Kota Pagar Alam,NASA-MODIS,Medium,1
+2026,8,Kota Pagar Alam,NASA-NOAA20,Medium,1
+2026,8,Kota Palembang,NASA-MODIS,High,2
+2026,8,Kota Palembang,NASA-MODIS,Medium,2
+2026,8,Kota Palembang,NASA-NOAA20,Low,1
+2026,8,Kota Palembang,NASA-NOAA20,Medium,16
+2026,8,Kota Prabumulih,NASA-MODIS,Medium,1
+2026,8,Kota Prabumulih,NASA-NOAA20,Medium,9
+2026,8,Lahat,NASA-MODIS,Medium,34
+2026,8,Lahat,NASA-NOAA20,Low,19
+2026,8,Lahat,NASA-NOAA20,Medium,246
+2026,8,Muara Enim,NASA-MODIS,High,97
+2026,8,Muara Enim,NASA-MODIS,Low,7
+2026,8,Muara Enim,NASA-MODIS,Medium,184
+2026,8,Muara Enim,NASA-NOAA20,High,21
+2026,8,Muara Enim,NASA-NOAA20,Low,28
+2026,8,Muara Enim,NASA-NOAA20,Medium,852
+2026,8,Musi Banyuasin,NASA-MODIS,High,100
+2026,8,Musi Banyuasin,NASA-MODIS,Low,19
+2026,8,Musi Banyuasin,NASA-MODIS,Medium,232
+2026,8,Musi Banyuasin,NASA-NOAA20,High,33
+2026,8,Musi Banyuasin,NASA-NOAA20,Low,26
+2026,8,Musi Banyuasin,NASA-NOAA20,Medium,878
+2026,8,Musi Rawas,NASA-MODIS,High,3
+2026,8,Musi Rawas,NASA-MODIS,Low,2
+2026,8,Musi Rawas,NASA-MODIS,Medium,41
+2026,8,Musi Rawas,NASA-NOAA20,High,4
+2026,8,Musi Rawas,NASA-NOAA20,Low,2
+2026,8,Musi Rawas,NASA-NOAA20,Medium,144
+2026,8,Musi Rawas Utara,NASA-MODIS,High,14
+2026,8,Musi Rawas Utara,NASA-MODIS,Low,3
+2026,8,Musi Rawas Utara,NASA-MODIS,Medium,56
+2026,8,Musi Rawas Utara,NASA-NOAA20,High,9
+2026,8,Musi Rawas Utara,NASA-NOAA20,Low,1
+2026,8,Musi Rawas Utara,NASA-NOAA20,Medium,227
+2026,8,Ogan Ilir,NASA-MODIS,High,28
+2026,8,Ogan Ilir,NASA-MODIS,Low,2
+2026,8,Ogan Ilir,NASA-MODIS,Medium,75
+2026,8,Ogan Ilir,NASA-NOAA20,High,16
+2026,8,Ogan Ilir,NASA-NOAA20,Low,9
+2026,8,Ogan Ilir,NASA-NOAA20,Medium,279
+2026,8,Ogan Komering Ilir,NASA-MODIS,High,321
+2026,8,Ogan Komering Ilir,NASA-MODIS,Low,19
+2026,8,Ogan Komering Ilir,NASA-MODIS,Medium,340
+2026,8,Ogan Komering Ilir,NASA-NOAA20,High,174
+2026,8,Ogan Komering Ilir,NASA-NOAA20,Low,51
+2026,8,Ogan Komering Ilir,NASA-NOAA20,Medium,2764
+2026,8,Ogan Komering Ulu,NASA-MODIS,High,15
+2026,8,Ogan Komering Ulu,NASA-MODIS,Low,2
+2026,8,Ogan Komering Ulu,NASA-MODIS,Medium,60
+2026,8,Ogan Komering Ulu,NASA-NOAA20,High,6
+2026,8,Ogan Komering Ulu,NASA-NOAA20,Low,6
+2026,8,Ogan Komering Ulu,NASA-NOAA20,Medium,136
+2026,8,Ogan Komering Ulu Selatan,NASA-MODIS,High,5
+2026,8,Ogan Komering Ulu Selatan,NASA-MODIS,Medium,29
+2026,8,Ogan Komering Ulu Selatan,NASA-NOAA20,High,1
+2026,8,Ogan Komering Ulu Selatan,NASA-NOAA20,Low,2
+2026,8,Ogan Komering Ulu Selatan,NASA-NOAA20,Medium,61
+2026,8,Ogan Komering Ulu Timur,NASA-MODIS,High,67
+2026,8,Ogan Komering Ulu Timur,NASA-MODIS,Low,3
+2026,8,Ogan Komering Ulu Timur,NASA-MODIS,Medium,82
+2026,8,Ogan Komering Ulu Timur,NASA-NOAA20,High,14
+2026,8,Ogan Komering Ulu Timur,NASA-NOAA20,Low,25
+2026,8,Ogan Komering Ulu Timur,NASA-NOAA20,Medium,381
+2026,8,Penukal Abab Lematang Ilir,NASA-MODIS,High,19
+2026,8,Penukal Abab Lematang Ilir,NASA-MODIS,Low,7
+2026,8,Penukal Abab Lematang Ilir,NASA-MODIS,Medium,61
+2026,8,Penukal Abab Lematang Ilir,NASA-NOAA20,High,8
+2026,8,Penukal Abab Lematang Ilir,NASA-NOAA20,Low,3
+2026,8,Penukal Abab Lematang Ilir,NASA-NOAA20,Medium,219
+2026,9,Banyuasin,NASA-MODIS,High,294
+2026,9,Banyuasin,NASA-MODIS,Low,53
+2026,9,Banyuasin,NASA-MODIS,Medium,495
+2026,9,Banyuasin,NASA-NOAA20,High,156
+2026,9,Banyuasin,NASA-NOAA20,Low,185
+2026,9,Banyuasin,NASA-NOAA20,Medium,3015
+2026,9,Empat Lawang,NASA-MODIS,High,1
+2026,9,Empat Lawang,NASA-MODIS,Medium,14
+2026,9,Empat Lawang,NASA-NOAA20,High,3
+2026,9,Empat Lawang,NASA-NOAA20,Low,3
+2026,9,Empat Lawang,NASA-NOAA20,Medium,71
+2026,9,Kota Lubuklinggau,NASA-MODIS,High,2
+2026,9,Kota Lubuklinggau,NASA-MODIS,Medium,4
+2026,9,Kota Lubuklinggau,NASA-NOAA20,Low,2
+2026,9,Kota Lubuklinggau,NASA-NOAA20,Medium,10
+2026,9,Kota Pagar Alam,NASA-MODIS,Medium,2
+2026,9,Kota Pagar Alam,NASA-NOAA20,High,2
+2026,9,Kota Pagar Alam,NASA-NOAA20,Medium,5
+2026,9,Kota Palembang,NASA-MODIS,High,2
+2026,9,Kota Palembang,NASA-MODIS,Medium,5
+2026,9,Kota Palembang,NASA-NOAA20,High,1
+2026,9,Kota Palembang,NASA-NOAA20,Medium,21
+2026,9,Kota Prabumulih,NASA-MODIS,High,1
+2026,9,Kota Prabumulih,NASA-MODIS,Medium,3
+2026,9,Kota Prabumulih,NASA-NOAA20,Medium,23
+2026,9,Lahat,NASA-MODIS,High,4
+2026,9,Lahat,NASA-MODIS,Low,1
+2026,9,Lahat,NASA-MODIS,Medium,29
+2026,9,Lahat,NASA-NOAA20,High,4
+2026,9,Lahat,NASA-NOAA20,Low,15
+2026,9,Lahat,NASA-NOAA20,Medium,205
+2026,9,Muara Enim,NASA-MODIS,High,269
+2026,9,Muara Enim,NASA-MODIS,Low,32
+2026,9,Muara Enim,NASA-MODIS,Medium,348
+2026,9,Muara Enim,NASA-NOAA20,High,43
+2026,9,Muara Enim,NASA-NOAA20,Low,98
+2026,9,Muara Enim,NASA-NOAA20,Medium,1957
+2026,9,Musi Banyuasin,NASA-MODIS,High,368
+2026,9,Musi Banyuasin,NASA-MODIS,Low,40
+2026,9,Musi Banyuasin,NASA-MODIS,Medium,458
+2026,9,Musi Banyuasin,NASA-NOAA20,High,143
+2026,9,Musi Banyuasin,NASA-NOAA20,Low,139
+2026,9,Musi Banyuasin,NASA-NOAA20,Medium,3057
+2026,9,Musi Rawas,NASA-MODIS,High,71
+2026,9,Musi Rawas,NASA-MODIS,Low,3
+2026,9,Musi Rawas,NASA-MODIS,Medium,175
+2026,9,Musi Rawas,NASA-NOAA20,High,19
+2026,9,Musi Rawas,NASA-NOAA20,Low,69
+2026,9,Musi Rawas,NASA-NOAA20,Medium,621
+2026,9,Musi Rawas Utara,NASA-MODIS,High,65
+2026,9,Musi Rawas Utara,NASA-MODIS,Low,4
+2026,9,Musi Rawas Utara,NASA-MODIS,Medium,112
+2026,9,Musi Rawas Utara,NASA-NOAA20,High,24
+2026,9,Musi Rawas Utara,NASA-NOAA20,Low,40
+2026,9,Musi Rawas Utara,NASA-NOAA20,Medium,559
+2026,9,Ogan Ilir,NASA-MODIS,High,65
+2026,9,Ogan Ilir,NASA-MODIS,Low,5
+2026,9,Ogan Ilir,NASA-MODIS,Medium,145
+2026,9,Ogan Ilir,NASA-NOAA20,High,18
+2026,9,Ogan Ilir,NASA-NOAA20,Low,33
+2026,9,Ogan Ilir,NASA-NOAA20,Medium,421
+2026,9,Ogan Komering Ilir,NASA-MODIS,High,796
+2026,9,Ogan Komering Ilir,NASA-MODIS,Low,128
+2026,9,Ogan Komering Ilir,NASA-MODIS,Medium,1165
+2026,9,Ogan Komering Ilir,NASA-NOAA20,High,208
+2026,9,Ogan Komering Ilir,NASA-NOAA20,Low,240
+2026,9,Ogan Komering Ilir,NASA-NOAA20,Medium,6136
+2026,9,Ogan Komering Ulu,NASA-MODIS,High,27
+2026,9,Ogan Komering Ulu,NASA-MODIS,Low,3
+2026,9,Ogan Komering Ulu,NASA-MODIS,Medium,98
+2026,9,Ogan Komering Ulu,NASA-NOAA20,High,8
+2026,9,Ogan Komering Ulu,NASA-NOAA20,Low,35
+2026,9,Ogan Komering Ulu,NASA-NOAA20,Medium,352
+2026,9,Ogan Komering Ulu Selatan,NASA-MODIS,High,12
+2026,9,Ogan Komering Ulu Selatan,NASA-MODIS,Low,1
+2026,9,Ogan Komering Ulu Selatan,NASA-MODIS,Medium,55
+2026,9,Ogan Komering Ulu Selatan,NASA-NOAA20,High,3
+2026,9,Ogan Komering Ulu Selatan,NASA-NOAA20,Low,3
+2026,9,Ogan Komering Ulu Selatan,NASA-NOAA20,Medium,90
+2026,9,Ogan Komering Ulu Timur,NASA-MODIS,High,47
+2026,9,Ogan Komering Ulu Timur,NASA-MODIS,Low,8
+2026,9,Ogan Komering Ulu Timur,NASA-MODIS,Medium,115
+2026,9,Ogan Komering Ulu Timur,NASA-NOAA20,High,10
+2026,9,Ogan Komering Ulu Timur,NASA-NOAA20,Low,54
+2026,9,Ogan Komering Ulu Timur,NASA-NOAA20,Medium,454
+2026,9,Penukal Abab Lematang Ilir,NASA-MODIS,High,33
+2026,9,Penukal Abab Lematang Ilir,NASA-MODIS,Low,2
+2026,9,Penukal Abab Lematang Ilir,NASA-MODIS,Medium,70
+2026,9,Penukal Abab Lematang Ilir,NASA-NOAA20,High,7
+2026,9,Penukal Abab Lematang Ilir,NASA-NOAA20,Low,26
+2026,9,Penukal Abab Lematang Ilir,NASA-NOAA20,Medium,382
+2026,10,Banyuasin,NASA-MODIS,High,227
+2026,10,Banyuasin,NASA-MODIS,Low,52
+2026,10,Banyuasin,NASA-MODIS,Medium,347
+2026,10,Banyuasin,NASA-NOAA20,High,58
+2026,10,Banyuasin,NASA-NOAA20,Low,165
+2026,10,Banyuasin,NASA-NOAA20,Medium,2916
+2026,10,Empat Lawang,NASA-MODIS,High,3
+2026,10,Empat Lawang,NASA-MODIS,Low,1
+2026,10,Empat Lawang,NASA-MODIS,Medium,10
+2026,10,Empat Lawang,NASA-NOAA20,High,2
+2026,10,Empat Lawang,NASA-NOAA20,Low,1
+2026,10,Empat Lawang,NASA-NOAA20,Medium,65
+2026,10,Kota Lubuklinggau,NASA-NOAA20,Medium,10
+2026,10,Kota Pagar Alam,NASA-MODIS,Low,2
+2026,10,Kota Pagar Alam,NASA-NOAA20,Medium,3
+2026,10,Kota Palembang,NASA-MODIS,Medium,1
+2026,10,Kota Palembang,NASA-NOAA20,Medium,4
+2026,10,Kota Prabumulih,NASA-NOAA20,Medium,18
+2026,10,Lahat,NASA-MODIS,High,4
+2026,10,Lahat,NASA-MODIS,Low,1
+2026,10,Lahat,NASA-MODIS,Medium,27
+2026,10,Lahat,NASA-NOAA20,High,3
+2026,10,Lahat,NASA-NOAA20,Low,13
+2026,10,Lahat,NASA-NOAA20,Medium,169
+2026,10,Muara Enim,NASA-MODIS,High,117
+2026,10,Muara Enim,NASA-MODIS,Low,7
+2026,10,Muara Enim,NASA-MODIS,Medium,126
+2026,10,Muara Enim,NASA-NOAA20,High,17
+2026,10,Muara Enim,NASA-NOAA20,Low,38
+2026,10,Muara Enim,NASA-NOAA20,Medium,934
+2026,10,Musi Banyuasin,NASA-MODIS,High,322
+2026,10,Musi Banyuasin,NASA-MODIS,Low,46
+2026,10,Musi Banyuasin,NASA-MODIS,Medium,367
+2026,10,Musi Banyuasin,NASA-NOAA20,High,78
+2026,10,Musi Banyuasin,NASA-NOAA20,Low,84
+2026,10,Musi Banyuasin,NASA-NOAA20,Medium,3367
+2026,10,Musi Rawas,NASA-MODIS,High,10
+2026,10,Musi Rawas,NASA-MODIS,Low,1
+2026,10,Musi Rawas,NASA-MODIS,Medium,49
+2026,10,Musi Rawas,NASA-NOAA20,High,3
+2026,10,Musi Rawas,NASA-NOAA20,Low,9
+2026,10,Musi Rawas,NASA-NOAA20,Medium,285
+2026,10,Musi Rawas Utara,NASA-MODIS,High,16
+2026,10,Musi Rawas Utara,NASA-MODIS,Low,4
+2026,10,Musi Rawas Utara,NASA-MODIS,Medium,63
+2026,10,Musi Rawas Utara,NASA-NOAA20,High,3
+2026,10,Musi Rawas Utara,NASA-NOAA20,Low,8
+2026,10,Musi Rawas Utara,NASA-NOAA20,Medium,315
+2026,10,Ogan Ilir,NASA-MODIS,High,26
+2026,10,Ogan Ilir,NASA-MODIS,Low,4
+2026,10,Ogan Ilir,NASA-MODIS,Medium,66
+2026,10,Ogan Ilir,NASA-NOAA20,High,13
+2026,10,Ogan Ilir,NASA-NOAA20,Low,20
+2026,10,Ogan Ilir,NASA-NOAA20,Medium,347
+2026,10,Ogan Komering Ilir,NASA-MODIS,High,1612
+2026,10,Ogan Komering Ilir,NASA-MODIS,Low,211
+2026,10,Ogan Komering Ilir,NASA-MODIS,Medium,1533
+2026,10,Ogan Komering Ilir,NASA-NOAA20,High,587
+2026,10,Ogan Komering Ilir,NASA-NOAA20,Low,753
+2026,10,Ogan Komering Ilir,NASA-NOAA20,Medium,13533
+2026,10,Ogan Komering Ulu,NASA-MODIS,High,11
+2026,10,Ogan Komering Ulu,NASA-MODIS,Low,3
+2026,10,Ogan Komering Ulu,NASA-MODIS,Medium,34
+2026,10,Ogan Komering Ulu,NASA-NOAA20,Low,9
+2026,10,Ogan Komering Ulu,NASA-NOAA20,Medium,134
+2026,10,Ogan Komering Ulu Selatan,NASA-MODIS,High,11
+2026,10,Ogan Komering Ulu Selatan,NASA-MODIS,Medium,51
+2026,10,Ogan Komering Ulu Selatan,NASA-NOAA20,High,2
+2026,10,Ogan Komering Ulu Selatan,NASA-NOAA20,Low,10
+2026,10,Ogan Komering Ulu Selatan,NASA-NOAA20,Medium,100
+2026,10,Ogan Komering Ulu Timur,NASA-MODIS,High,25
+2026,10,Ogan Komering Ulu Timur,NASA-MODIS,Low,6
+2026,10,Ogan Komering Ulu Timur,NASA-MODIS,Medium,77
+2026,10,Ogan Komering Ulu Timur,NASA-NOAA20,High,6
+2026,10,Ogan Komering Ulu Timur,NASA-NOAA20,Low,29
+2026,10,Ogan Komering Ulu Timur,NASA-NOAA20,Medium,348
+2026,10,Penukal Abab Lematang Ilir,NASA-MODIS,High,1
+2026,10,Penukal Abab Lematang Ilir,NASA-MODIS,Medium,18
+2026,10,Penukal Abab Lematang Ilir,NASA-NOAA20,Low,6
+2026,10,Penukal Abab Lematang Ilir,NASA-NOAA20,Medium,180
+2026,11,Banyuasin,NASA-MODIS,High,1
+2026,11,Banyuasin,NASA-MODIS,Low,2
+2026,11,Banyuasin,NASA-MODIS,Medium,7
+2026,11,Banyuasin,NASA-NOAA20,Low,1
+2026,11,Banyuasin,NASA-NOAA20,Medium,92
+2026,11,Banyuasin,NASA-NOAA21,Low,3
+2026,11,Banyuasin,NASA-NOAA21,Medium,66
+2026,11,Empat Lawang,NASA-NOAA20,Medium,6
+2026,11,Empat Lawang,NASA-NOAA21,Medium,12
+2026,11,Kota Lubuklinggau,NASA-NOAA21,Medium,2
+2026,11,Kota Pagar Alam,NASA-NOAA20,Medium,2
+2026,11,Kota Pagar Alam,NASA-NOAA21,Medium,4
+2026,11,Kota Palembang,NASA-NOAA20,Medium,2
+2026,11,Kota Palembang,NASA-NOAA21,Medium,1
+2026,11,Kota Prabumulih,NASA-NOAA20,Medium,15
+2026,11,Kota Prabumulih,NASA-NOAA21,Medium,20
+2026,11,Lahat,NASA-MODIS,Medium,10
+2026,11,Lahat,NASA-NOAA20,Low,1
+2026,11,Lahat,NASA-NOAA20,Medium,41
+2026,11,Lahat,NASA-NOAA21,Medium,42
+2026,11,Muara Enim,NASA-MODIS,High,3
+2026,11,Muara Enim,NASA-MODIS,Medium,13
+2026,11,Muara Enim,NASA-NOAA20,Low,1
+2026,11,Muara Enim,NASA-NOAA20,Medium,91
+2026,11,Muara Enim,NASA-NOAA21,Medium,79
+2026,11,Musi Banyuasin,NASA-MODIS,Low,1
+2026,11,Musi Banyuasin,NASA-MODIS,Medium,13
+2026,11,Musi Banyuasin,NASA-NOAA20,Low,2
+2026,11,Musi Banyuasin,NASA-NOAA20,Medium,114
+2026,11,Musi Banyuasin,NASA-NOAA21,Low,1
+2026,11,Musi Banyuasin,NASA-NOAA21,Medium,94
+2026,11,Musi Rawas,NASA-MODIS,High,2
+2026,11,Musi Rawas,NASA-MODIS,Medium,17
+2026,11,Musi Rawas,NASA-NOAA20,Medium,14
+2026,11,Musi Rawas,NASA-NOAA21,Low,1
+2026,11,Musi Rawas,NASA-NOAA21,Medium,22
+2026,11,Musi Rawas Utara,NASA-MODIS,High,2
+2026,11,Musi Rawas Utara,NASA-MODIS,Medium,12
+2026,11,Musi Rawas Utara,NASA-NOAA20,Medium,22
+2026,11,Musi Rawas Utara,NASA-NOAA21,Medium,21
+2026,11,Ogan Ilir,NASA-MODIS,High,4
+2026,11,Ogan Ilir,NASA-MODIS,Low,1
+2026,11,Ogan Ilir,NASA-MODIS,Medium,6
+2026,11,Ogan Ilir,NASA-NOAA20,High,1
+2026,11,Ogan Ilir,NASA-NOAA20,Low,2
+2026,11,Ogan Ilir,NASA-NOAA20,Medium,33
+2026,11,Ogan Ilir,NASA-NOAA21,Low,1
+2026,11,Ogan Ilir,NASA-NOAA21,Medium,38
+2026,11,Ogan Komering Ilir,NASA-MODIS,High,16
+2026,11,Ogan Komering Ilir,NASA-MODIS,Low,7
+2026,11,Ogan Komering Ilir,NASA-MODIS,Medium,52
+2026,11,Ogan Komering Ilir,NASA-NOAA20,High,1
+2026,11,Ogan Komering Ilir,NASA-NOAA20,Low,12
+2026,11,Ogan Komering Ilir,NASA-NOAA20,Medium,373
+2026,11,Ogan Komering Ilir,NASA-NOAA21,High,3
+2026,11,Ogan Komering Ilir,NASA-NOAA21,Low,20
+2026,11,Ogan Komering Ilir,NASA-NOAA21,Medium,266
+2026,11,Ogan Komering Ulu,NASA-MODIS,Medium,4
+2026,11,Ogan Komering Ulu,NASA-NOAA20,High,2
+2026,11,Ogan Komering Ulu,NASA-NOAA20,Low,2
+2026,11,Ogan Komering Ulu,NASA-NOAA20,Medium,52
+2026,11,Ogan Komering Ulu,NASA-NOAA21,Low,3
+2026,11,Ogan Komering Ulu,NASA-NOAA21,Medium,49
+2026,11,Ogan Komering Ulu Selatan,NASA-MODIS,Medium,1
+2026,11,Ogan Komering Ulu Selatan,NASA-NOAA20,High,1
+2026,11,Ogan Komering Ulu Selatan,NASA-NOAA20,Medium,24
+2026,11,Ogan Komering Ulu Selatan,NASA-NOAA21,Medium,26
+2026,11,Ogan Komering Ulu Timur,NASA-MODIS,Medium,3
+2026,11,Ogan Komering Ulu Timur,NASA-NOAA20,Medium,41
+2026,11,Ogan Komering Ulu Timur,NASA-NOAA21,Low,1
+2026,11,Ogan Komering Ulu Timur,NASA-NOAA21,Medium,33
+2026,11,Penukal Abab Lematang Ilir,NASA-MODIS,Medium,5
+2026,11,Penukal Abab Lematang Ilir,NASA-NOAA20,Low,1
+2026,11,Penukal Abab Lematang Ilir,NASA-NOAA20,Medium,24
+2026,11,Penukal Abab Lematang Ilir,NASA-NOAA21,Medium,34
+2026,12,Banyuasin,NASA-MODIS,Medium,6
+2026,12,Banyuasin,NASA-NOAA20,Medium,26
+2026,12,Banyuasin,NASA-NOAA21,Medium,28
+2026,12,Empat Lawang,NASA-NOAA20,Medium,1
+2026,12,Empat Lawang,NASA-NOAA21,Medium,3
+2026,12,Kota Lubuklinggau,NASA-NOAA21,Medium,2
+2026,12,Kota Pagar Alam,NASA-NOAA21,Medium,1
+2026,12,Kota Palembang,NASA-NOAA20,Medium,5
+2026,12,Kota Prabumulih,NASA-NOAA20,Medium,6
+2026,12,Kota Prabumulih,NASA-NOAA21,Medium,9
+2026,12,Lahat,NASA-MODIS,Medium,2
+2026,12,Lahat,NASA-NOAA20,Medium,13
+2026,12,Lahat,NASA-NOAA21,Medium,26
+2026,12,Muara Enim,NASA-MODIS,High,2
+2026,12,Muara Enim,NASA-MODIS,Medium,17
+2026,12,Muara Enim,NASA-NOAA20,Low,1
+2026,12,Muara Enim,NASA-NOAA20,Medium,42
+2026,12,Muara Enim,NASA-NOAA21,Low,2
+2026,12,Muara Enim,NASA-NOAA21,Medium,42
+2026,12,Musi Banyuasin,NASA-MODIS,High,1
+2026,12,Musi Banyuasin,NASA-MODIS,Medium,5
+2026,12,Musi Banyuasin,NASA-NOAA20,Medium,37
+2026,12,Musi Banyuasin,NASA-NOAA21,Medium,45
+2026,12,Musi Rawas,NASA-MODIS,Medium,2
+2026,12,Musi Rawas,NASA-NOAA20,Medium,13
+2026,12,Musi Rawas,NASA-NOAA21,Medium,13
+2026,12,Musi Rawas Utara,NASA-NOAA20,Medium,4
+2026,12,Musi Rawas Utara,NASA-NOAA21,High,1
+2026,12,Musi Rawas Utara,NASA-NOAA21,Medium,3
+2026,12,Ogan Ilir,NASA-MODIS,Medium,6
+2026,12,Ogan Ilir,NASA-NOAA20,Medium,13
+2026,12,Ogan Ilir,NASA-NOAA21,High,2
+2026,12,Ogan Ilir,NASA-NOAA21,Medium,23
+2026,12,Ogan Komering Ilir,NASA-MODIS,Medium,4
+2026,12,Ogan Komering Ilir,NASA-NOAA20,Medium,28
+2026,12,Ogan Komering Ilir,NASA-NOAA21,High,2
+2026,12,Ogan Komering Ilir,NASA-NOAA21,Medium,30
+2026,12,Ogan Komering Ulu,NASA-NOAA20,Medium,7
+2026,12,Ogan Komering Ulu,NASA-NOAA21,High,1
+2026,12,Ogan Komering Ulu,NASA-NOAA21,Low,1
+2026,12,Ogan Komering Ulu,NASA-NOAA21,Medium,25
+2026,12,Ogan Komering Ulu Selatan,NASA-NOAA20,Medium,15
+2026,12,Ogan Komering Ulu Selatan,NASA-NOAA21,Medium,24
+2026,12,Ogan Komering Ulu Timur,NASA-MODIS,Medium,1
+2026,12,Ogan Komering Ulu Timur,NASA-NOAA20,Medium,7
+2026,12,Ogan Komering Ulu Timur,NASA-NOAA21,Medium,15
+2026,12,Penukal Abab Lematang Ilir,NASA-MODIS,High,3
+2026,12,Penukal Abab Lematang Ilir,NASA-MODIS,Medium,4
+2026,12,Penukal Abab Lematang Ilir,NASA-NOAA20,High,1
+2026,12,Penukal Abab Lematang Ilir,NASA-NOAA20,Medium,35
+2026,12,Penukal Abab Lematang Ilir,NASA-NOAA21,Medium,25

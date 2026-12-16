@@ -1,0 +1,86 @@
+tahun,kode_wilayah,wilayah_raw,wilayah_std,garis_kemiskinan_maret,jumlah_miskin_maret_ribu,persentase_miskin_maret
+2021,1601,Ogan Komering Ulu,Ogan Komering Ulu,481139,47.5,12.62
+2021,1602,Ogan Komering Ilir,Ogan Komering Ilir,393240,124.78,14.68
+2021,1603,Muara Enim,Muara Enim,405782,80.4,12.32
+2021,1604,Lahat,Lahat,485142,68.4,16.459999999999997
+2021,1605,Musi Rawas,Musi Rawas,493675,57.46,13.89
+2021,1606,Musi Banyuasin,Musi Banyuasin,537774,105.23,15.84
+2021,1607,Banyu Asin,Banyuasin,445089,94.08,10.75
+2021,1608,Ogan Komering Ulu Timur,Ogan Komering Ulu Timur,362446,72.89,10.6
+2021,1609,Ogan Komering Ulu Selatan,Ogan Komering Ulu Selatan,359859,41.230000000000004,11.12
+2021,1610,Ogan Ilir,Ogan Ilir,492537,60.5,13.82
+2021,1611,Empat Lawang,Empat Lawang,360378,34.11,13.350000000000001
+2021,1612,Penukal Abab Lematang Ilir,Penukal Abab Lematang Ilir,435379,25.1,12.91
+2021,1613,Musi Rawas Utara,Musi Rawas Utara,532273,39.5,20.110000000000003
+2021,1671,Kota Palembang,Kota Palembang,567518,194.12,11.34
+2021,1672,Kota Pagar Alam,Kota Pagar Alam,356287,13.27,9.4
+2021,1673,Kota Lubuklinggau,Kota Lubuklinggau,516763,31.610000000000003,13.229999999999999
+2021,1674,Kota Prabumulih,Kota Prabumulih,592210,23.6,12.2
+2022,1601,Ogan Komering Ulu,Ogan Komering Ulu,511887,44.2,11.61
+2022,1602,Ogan Komering Ilir,Ogan Komering Ilir,416417,113.79,13.229999999999999
+2022,1603,Muara Enim,Muara Enim,426216,73.53,11.12
+2022,1604,Lahat,Lahat,513085,65.39,15.61
+2022,1605,Musi Rawas,Musi Rawas,524110,55.8,13.34
+2022,1606,Musi Banyuasin,Musi Banyuasin,566393,102.24000000000001,15.19
+2022,1607,Banyu Asin,Banyuasin,477393,88.55,10
+2022,1608,Ogan Komering Ulu Timur,Ogan Komering Ulu Timur,383463,69.69,10.05
+2022,1609,Ogan Komering Ulu Selatan,Ogan Komering Ulu Selatan,379854,39.61,10.56
+2022,1610,Ogan Ilir,Ogan Ilir,523864,54.55,12.33
+2022,1611,Empat Lawang,Empat Lawang,384199,31.06,12.03
+2022,1612,Penukal Abab Lematang Ilir,Penukal Abab Lematang Ilir,458746,23.14,11.76
+2022,1613,Musi Rawas Utara,Musi Rawas Utara,565070,36.65,18.45
+2022,1671,Kota Palembang,Kota Palembang,597136,181.65,10.48
+2022,1672,Kota Pagar Alam,Kota Pagar Alam,370417,12.05,8.47
+2022,1673,Kota Lubuklinggau,Kota Lubuklinggau,541784,30.68,12.68
+2022,1674,Kota Prabumulih,Kota Prabumulih,623429,22.12,11.28
+2023,1601,Ogan Komering Ulu,Ogan Komering Ulu,548200,44.11,11.46
+2023,1602,Ogan Komering Ilir,Ogan Komering Ilir,444881,114.48,13.15
+2023,1603,Muara Enim,Muara Enim,467396,73.24000000000001,10.93
+2023,1604,Lahat,Lahat,547203,63.36,15
+2023,1605,Musi Rawas,Musi Rawas,564151,59.75,14.129999999999999
+2023,1606,Musi Banyuasin,Musi Banyuasin,593258,101.63,14.9
+2023,1607,Banyu Asin,Banyuasin,509264,85.88,9.58
+2023,1608,Ogan Komering Ulu Timur,Ogan Komering Ulu Timur,410548,69.91000000000001,9.99
+2023,1609,Ogan Komering Ulu Selatan,Ogan Komering Ulu Selatan,413228,39.3,10.360000000000001
+2023,1610,Ogan Ilir,Ogan Ilir,571657,59.33,13.28
+2023,1611,Empat Lawang,Empat Lawang,411191,30.779999999999998,11.8
+2023,1612,Penukal Abab Lematang Ilir,Penukal Abab Lematang Ilir,487341,21.72,10.91
+2023,1613,Musi Rawas Utara,Musi Rawas Utara,604903,36.68,18.259999999999998
+2023,1671,Kota Palembang,Kota Palembang,643356,179.45000000000002,10.219999999999999
+2023,1672,Kota Pagar Alam,Kota Pagar Alam,408917,12.729999999999999,8.88
+2023,1673,Kota Lubuklinggau,Kota Lubuklinggau,583867,31.02,12.65
+2023,1674,Kota Prabumulih,Kota Prabumulih,649951,22.330000000000002,11.229999999999999
+2024,1601,Ogan Komering Ulu,Ogan Komering Ulu,563523,41.54,10.68
+2024,1602,Ogan Komering Ilir,Ogan Komering Ilir,473057,106.36999999999999,12.08
+2024,1603,Muara Enim,Muara Enim,491107,66.42,9.79
+2024,1604,Lahat,Lahat,582041,60.190000000000005,14.139999999999999
+2024,1605,Musi Rawas,Musi Rawas,589926,57.44,13.44
+2024,1606,Musi Banyuasin,Musi Banyuasin,594355,88.94000000000001,12.88
+2024,1607,Banyu Asin,Banyuasin,539283,84.36,9.31
+2024,1608,Ogan Komering Ulu Timur,Ogan Komering Ulu Timur,434534,68.74000000000001,9.75
+2024,1609,Ogan Komering Ulu Selatan,Ogan Komering Ulu Selatan,436420,37.809999999999995,9.860000000000001
+2024,1610,Ogan Ilir,Ogan Ilir,589012,55.49,12.3
+2024,1611,Empat Lawang,Empat Lawang,421747,28.419999999999998,10.78
+2024,1612,Penukal Abab Lematang Ilir,Penukal Abab Lematang Ilir,503822,19.79,9.82
+2024,1613,Musi Rawas Utara,Musi Rawas Utara,638089,35.290000000000006,17.38
+2024,1671,Kota Palembang,Kota Palembang,660932,173.59,9.77
+2024,1672,Kota Pagar Alam,Kota Pagar Alam,427007,11.82,8.18
+2024,1673,Kota Lubuklinggau,Kota Lubuklinggau,598850,27.650000000000002,11.139999999999999
+2024,1674,Kota Prabumulih,Kota Prabumulih,650002,20.41,10.129999999999999
+2025,1601,Ogan Komering Ulu,Ogan Komering Ulu,588225,39.58,10.08
+2025,1602,Ogan Komering Ilir,Ogan Komering Ilir,493783,105.26,11.84
+2025,1603,Muara Enim,Muara Enim,512439,64.82,9.450000000000001
+2025,1604,Lahat,Lahat,606881,58.660000000000004,13.69
+2025,1605,Musi Rawas,Musi Rawas,616298,54.7,12.67
+2025,1606,Musi Banyuasin,Musi Banyuasin,627094,69.61,9.97
+2025,1607,Banyu Asin,Banyuasin,560840,77.63,8.48
+2025,1608,Ogan Komering Ulu Timur,Ogan Komering Ulu Timur,453488,62.89,8.860000000000001
+2025,1609,Ogan Komering Ulu Selatan,Ogan Komering Ulu Selatan,456280,35.49,9.17
+2025,1610,Ogan Ilir,Ogan Ilir,614656,53.21,11.69
+2025,1611,Empat Lawang,Empat Lawang,440405,27.88,10.48
+2025,1612,Penukal Abab Lematang Ilir,Penukal Abab Lematang Ilir,530583,18.87,9.27
+2025,1613,Musi Rawas Utara,Musi Rawas Utara,666294,31.25,15.25
+2025,1671,Kota Palembang,Kota Palembang,699920,162.31,9.04
+2025,1672,Kota Pagar Alam,Kota Pagar Alam,444962,11.2,7.7
+2025,1673,Kota Lubuklinggau,Kota Lubuklinggau,632783,26.35,10.49
+2025,1674,Kota Prabumulih,Kota Prabumulih,687666,19.89,9.75
